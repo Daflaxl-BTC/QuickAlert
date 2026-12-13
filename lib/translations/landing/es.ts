@@ -274,6 +274,14 @@ export const landing: LandingTranslation = {
     secondary: 'Para distribuidores y flotas',
   },
 
+  youtube: {
+    label: 'Vídeos explicativos',
+    title: '¿Avería? Así se actúa.',
+    text: 'El orden correcto tras una avería en la autopista y la comparación entre BASE y PRO, cada uno en dos minutos y medio (audio en alemán).',
+    hint: 'Al reproducir se carga YouTube (Google). Más información en la política de privacidad.',
+    channel: 'Todos los vídeos en YouTube',
+  },
+
   videos: {
     label: 'Vídeo',
     title: 'Lista en segundos.',

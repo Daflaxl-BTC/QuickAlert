@@ -20,6 +20,7 @@ export const es = {
     buyNow: "COMPRAR AHORA",
     buyNowShort: "COMPRAR",
     instagramAria: "Síguenos en Instagram",
+    youtubeAria: "Síguenos en YouTube",
   },
 
   // Hero Section
@@ -374,6 +375,7 @@ export const es = {
       terms: "Términos",
       manual: "Manual de usuario",
       instagram: "Instagram",
+      youtube: "YouTube",
     },
     copyright: "© 2026 QuickAlert",
   },

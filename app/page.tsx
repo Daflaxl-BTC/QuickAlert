@@ -5,6 +5,7 @@ import { landing } from '@/lib/translations/landing/de'
 import { faqJsonLd, organizationJsonLd, productJsonLd, websiteJsonLd } from '@/lib/seo'
 import { videoJsonLd } from '@/lib/videos'
 import { availableVideos } from '@/lib/videos.server'
+import { YOUTUBE_VIDEOS, youtubeJsonLd } from '@/lib/youtube'
 
 export const metadata: Metadata = {
   title: {
@@ -27,6 +28,8 @@ export default function Page() {
           productJsonLd('pro'),
           faqJsonLd(landing.faq.items),
           ...videos.map(videoJsonLd),
+          youtubeJsonLd(YOUTUBE_VIDEOS.panne),
+          youtubeJsonLd(YOUTUBE_VIDEOS.vergleich),
         ]}
       />
       <HomePage videos={videos} />

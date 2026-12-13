@@ -9,6 +9,7 @@
  */
 
 import { amazonProductUrl } from '@/lib/amazon'
+import { SOCIAL_PROFILES } from '@/lib/social'
 
 // Kanonische Domain = Vercel-Primaerdomain. quickalert.eu leitet bei Vercel auf www weiter;
 // Canonicals, Sitemap und Schema muessen deshalb auf www zeigen, sonst widersprechen sie sich.
@@ -53,7 +54,7 @@ export function organizationJsonLd() {
     name: SITE_NAME,
     url: SITE_URL,
     logo: `${SITE_URL}/QuickAlert-Logo-mit-Text.png`,
-    sameAs: ['https://www.instagram.com/quickalert_germany'],
+    sameAs: SOCIAL_PROFILES,
   }
 }
 

@@ -4,6 +4,8 @@ import Link from 'next/link'
 import JsonLd from '@/components/JsonLd'
 import { AnswerBox, BulletList, FaqList, GuideShell, ProductCta, Section } from '@/components/seo/GuideShell'
 import { articleJsonLd, breadcrumbJsonLd, faqJsonLd } from '@/lib/seo'
+import { YOUTUBE_VIDEOS, youtubeJsonLd } from '@/lib/youtube'
+import YouTubeEmbed from '@/components/YouTubeEmbed'
 
 const PATH = '/panne-autobahn'
 const UPDATED = '18.11.2026'
@@ -65,6 +67,7 @@ export default function Page() {
           ]),
           articleJsonLd({ path: PATH, title: TITLE, description: DESCRIPTION, image: '/landing/amazon/base-06.jpg' }),
           faqJsonLd(FAQ),
+          youtubeJsonLd(YOUTUBE_VIDEOS.panne),
         ]}
       />
       <GuideShell
@@ -96,6 +99,8 @@ export default function Page() {
             ))}
           </ol>
         </Section>
+
+        <YouTubeEmbed video={YOUTUBE_VIDEOS.panne} />
 
         <div className="overflow-hidden rounded-3xl border border-white/10">
           <Image

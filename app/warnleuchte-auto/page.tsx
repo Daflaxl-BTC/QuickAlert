@@ -6,6 +6,8 @@ import { AnswerBox, BulletList, FaqList, GuideShell, GuideVideo, ProductCta, Sec
 import { SITE_URL, breadcrumbJsonLd, faqJsonLd, productJsonLd } from '@/lib/seo'
 import { videoJsonLd } from '@/lib/videos'
 import { availableVideos } from '@/lib/videos.server'
+import { YOUTUBE_VIDEOS, youtubeJsonLd } from '@/lib/youtube'
+import YouTubeEmbed from '@/components/YouTubeEmbed'
 
 const PATH = '/warnleuchte-auto'
 const UPDATED = '18.11.2026'
@@ -78,6 +80,7 @@ export default function Page() {
           productJsonLd('base'),
           ...(video ? [videoJsonLd(video)] : []),
           faqJsonLd(FAQ),
+          youtubeJsonLd(YOUTUBE_VIDEOS.vergleich),
         ]}
       />
       <GuideShell
@@ -121,6 +124,8 @@ export default function Page() {
         </div>
 
         <GuideVideo video={video} />
+
+        <YouTubeEmbed video={YOUTUBE_VIDEOS.vergleich} />
 
         <Section title="Worauf du beim Kauf einer LED-Warnleuchte achten solltest">
           <BulletList

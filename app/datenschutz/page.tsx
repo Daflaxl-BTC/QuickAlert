@@ -123,6 +123,24 @@ export default function Datenschutz() {
                 </div>
 
                 <div className="p-4 rounded-2xl bg-zinc-50 border border-zinc-100">
+                  <h3 className="font-bold text-zinc-800 mb-2">Videos von YouTube (Zwei-Klick-Lösung)</h3>
+                  <p className="text-zinc-600 text-sm leading-relaxed mb-2">
+                    Auf einigen Seiten zeigen wir Erklärvideos von unserem YouTube-Kanal. Beim Aufruf der Seite wird
+                    nur ein Vorschaubild von unserem eigenen Server geladen; es werden keine Daten an YouTube
+                    übertragen. Erst wenn Sie auf das Vorschaubild klicken, lädt Ihr Browser den Player von
+                    youtube-nocookie.com (erweiterter Datenschutzmodus). Dabei erhält YouTube unter anderem Ihre
+                    IP-Adresse, Browserdaten und die aufgerufene Seite und kann Informationen auf Ihrem Endgerät
+                    speichern oder auslesen.
+                  </p>
+                  <p className="text-zinc-600 text-sm leading-relaxed">
+                    Anbieter ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.
+                    Rechtsgrundlage ist Ihre Einwilligung durch den Klick (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1
+                    TDDDG); ohne Klick findet keine Verbindung statt. Eine Übermittlung in die USA ist möglich (siehe
+                    Abschnitt 4). Es gelten die Datenschutzhinweise von Google.
+                  </p>
+                </div>
+
+                <div className="p-4 rounded-2xl bg-zinc-50 border border-zinc-100">
                   <h3 className="font-bold text-zinc-800 mb-2">Vorbestellung / Interessentenliste (eingestellt)</h3>
                   <p className="text-zinc-600 text-sm leading-relaxed mb-2">
                     Das Vorbestellformular wurde entfernt. Über diese Website werden keine Namen,
@@ -259,6 +277,11 @@ export default function Datenschutz() {
                   Für technisch notwendige Funktionen speichern wir einzelne Werte im Browser (Local Storage), etwa
                   Sprach- und Darstellungspräferenzen sowie den Hinweisstatus des Datenschutz-Banners. Diese
                   Speicherung erfolgt auf Grundlage von § 25 Abs. 2 Nr. 2 TDDDG.
+                </p>
+                <p className="text-sm">
+                  Eingebettete YouTube-Videos laden erst nach Ihrem Klick auf das Vorschaubild (siehe Abschnitt 2,
+                  Videos von YouTube). Ab diesem Zeitpunkt kann YouTube Informationen auf Ihrem Endgerät speichern oder
+                  auslesen; Grundlage ist Ihre Einwilligung nach § 25 Abs. 1 TDDDG.
                 </p>
               </div>
             </div>

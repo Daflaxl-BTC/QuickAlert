@@ -274,6 +274,14 @@ export const landing = {
     secondary: 'Für Händler & Flotten',
   },
 
+  youtube: {
+    label: 'Erklärvideos',
+    title: 'Panne? So gehst du richtig vor.',
+    text: 'Die richtige Reihenfolge bei einer Panne auf der Autobahn und der Vergleich von BASE und PRO, jeweils in zweieinhalb Minuten.',
+    hint: 'Beim Abspielen lädt YouTube (Google). Mehr dazu im Datenschutz.',
+    channel: 'Alle Videos auf YouTube',
+  },
+
   videos: {
     label: 'Video',
     title: 'In Sekunden einsatzbereit.',
