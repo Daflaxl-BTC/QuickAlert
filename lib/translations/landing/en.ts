@@ -274,6 +274,14 @@ export const landing: LandingTranslation = {
     secondary: 'For dealers & fleets',
   },
 
+  youtube: {
+    label: 'Explainer videos',
+    title: 'Breakdown? Here is what to do.',
+    text: 'The right order of steps after a breakdown on the motorway and how BASE and PRO compare, each in two and a half minutes (German audio).',
+    hint: 'Playing the video loads YouTube (Google). See our privacy policy.',
+    channel: 'All videos on YouTube',
+  },
+
   videos: {
     label: 'Video',
     title: 'Ready in seconds.',

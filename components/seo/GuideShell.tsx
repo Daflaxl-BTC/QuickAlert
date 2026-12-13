@@ -4,6 +4,7 @@ import { AMAZON_LINK_REL, amazonUrl } from '@/lib/amazon'
 import type { AmazonProduct } from '@/lib/amazon'
 import { GUIDES } from '@/lib/guides'
 import type { SiteVideo } from '@/lib/videos'
+import { SOCIAL_LINKS } from '@/lib/social'
 
 /* Gemeinsames Geruest fuer statische Ratgeber-/Keyword-Seiten (Server Components). */
 
@@ -123,6 +124,8 @@ export function GuideShell({
             <Link href="/manual" className="hover:text-white">Bedienungsanleitung</Link>
             <Link href="/impressum" className="hover:text-white">Impressum</Link>
             <Link href="/datenschutz" className="hover:text-white">Datenschutz</Link>
+            <a href={SOCIAL_LINKS.youtube} target="_blank" rel="noopener noreferrer" className="hover:text-white">YouTube</a>
+            <a href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-white">Instagram</a>
           </nav>
           <p className="text-xs text-zinc-600">© 2026 QuickAlert</p>
         </div>

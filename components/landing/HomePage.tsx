@@ -11,6 +11,9 @@ import type { Language } from '@/components/LanguageProvider'
 import type { SiteVideo } from '@/lib/videos'
 import { useTranslation } from '@/lib/translations/useTranslation'
 import { AMAZON_LINK_REL, amazonUrl } from '@/lib/amazon'
+import { SOCIAL_LINKS } from '@/lib/social'
+import { YOUTUBE_VIDEOS } from '@/lib/youtube'
+import YouTubeEmbed from '@/components/YouTubeEmbed'
 import {
   BatteryIcon,
   BoxIcon,
@@ -22,7 +25,8 @@ import {
 } from '@/components/QaIcons'
 
 const WHATSAPP_URL = 'https://wa.me/4915119784023'
-const INSTAGRAM_URL = 'https://www.instagram.com/quickalert_germany/'
+const INSTAGRAM_URL = SOCIAL_LINKS.instagram
+const YOUTUBE_URL = SOCIAL_LINKS.youtube
 // Uebersichtsseite mit den freigegebenen Anleitungen je Modell und Sprache
 const MANUAL_URL = '/manual'
 const LANGUAGES: Language[] = ['de', 'en', 'es']
@@ -369,6 +373,9 @@ export default function Home({ videos = [] }: { videos?: SiteVideo[] }) {
 
       {/* ---------- Videos (nur wenn Dateien vorhanden) ---------- */}
       {videos.length > 0 && <VideoSection videos={videos} />}
+
+      {/* ---------- Erklaervideos (YouTube, Zwei-Klick-Loesung) ---------- */}
+      <YouTubeSection />
 
       {/* ---------- Technik (Bento, hell) ---------- */}
       <section id="features" className="scroll-mt-24 bg-[#f3eee4] py-24 text-[#16171b] sm:py-32">
@@ -830,6 +837,9 @@ export default function Home({ videos = [] }: { videos?: SiteVideo[] }) {
             <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label={t.nav.instagramAria} className="qa-link hover:text-white">
               {t.footer.links.instagram}
             </a>
+            <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" aria-label={t.nav.youtubeAria} className="qa-link hover:text-white">
+              {t.footer.links.youtube}
+            </a>
           </nav>
         </Container>
         <Container className="mt-10 border-t border-white/[0.06] pt-6">
@@ -1025,6 +1035,39 @@ function CompareMark({ on }: { on: boolean }) {
     </span>
   ) : (
     <span className="text-zinc-600" aria-label="–">—</span>
+  )
+}
+
+function YouTubeSection() {
+  const y = useTranslation().landing.youtube
+  return (
+    <section id="erklaervideos" className="scroll-mt-24 border-t border-white/[0.06] py-24 sm:py-32">
+      <Container>
+        <Reveal className="max-w-2xl">
+          <Eyebrow>{y.label}</Eyebrow>
+          <h2 className="text-[clamp(30px,3.8vw,48px)] font-semibold leading-[1.06] tracking-[-0.035em] text-white">{y.title}</h2>
+          <p className="mt-5 max-w-lg leading-relaxed text-zinc-400">{y.text}</p>
+        </Reveal>
+        <div className="mt-12 grid items-start gap-6 md:grid-cols-2">
+          <Reveal>
+            <YouTubeEmbed video={YOUTUBE_VIDEOS.panne} hint={y.hint} />
+          </Reveal>
+          <Reveal delay={80}>
+            <YouTubeEmbed video={YOUTUBE_VIDEOS.vergleich} hint={y.hint} />
+          </Reveal>
+        </div>
+        <Reveal className="mt-10">
+          <a
+            href={YOUTUBE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[44px] items-center rounded-full border border-white/15 px-6 text-sm font-semibold text-white transition-colors hover:border-[#F5A623] hover:text-[#F5A623]"
+          >
+            {y.channel}
+          </a>
+        </Reveal>
+      </Container>
+    </section>
   )
 }
 
