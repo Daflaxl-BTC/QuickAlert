@@ -168,7 +168,7 @@ export const es = {
       price: "26,99€",
       period: "/ única vez",
       features: [
-        "Anillo LED certificado ECE R65",
+        "Anillo LED ámbar 360°",
         "Montaje magnético (220 km/h)",
         "IP65 resistente al agua y al polvo",
         "3x pilas AAA – disponibles en todas partes",

@@ -80,7 +80,7 @@ export const landing: LandingTranslation = {
     ring: {
       badge: 'The core',
       title: '360° LED ring',
-      text: 'Amber warning light in every direction. The light parameters meet ECE R65 – confirmed by tests at IDIADA.',
+      text: 'Amber warning light in every direction, so you can be seen from the front, the rear and the side.',
     },
     magnet: {
       title: 'Neodymium magnet base',
@@ -113,7 +113,6 @@ export const landing: LandingTranslation = {
     imageAlt: 'QuickAlert BASE – tested safety',
     rows: [
       { label: 'Light source', value: '360° LED ring', sub: 'Amber' },
-      { label: 'Light parameters', value: 'ECE R65', sub: 'according to IDIADA tests' },
       { label: 'Mounting', value: 'Neodymium magnet base', sub: 'for steel surfaces' },
       { label: 'Protection', value: 'IP54', sub: 'splash water & dust' },
       { label: 'Power', value: 'Standard batteries', sub: 'alkaline, included' },
@@ -135,7 +134,7 @@ export const landing: LandingTranslation = {
       tagline: 'Instant protection – before the warning triangle is even set up.',
       imageAlt: 'QuickAlert BASE warning light',
       features: [
-        '360° amber LED ring (ECE R65, according to IDIADA tests)',
+        '360° amber LED ring',
         'Neodymium magnet base – holds instantly',
         'IP54 splash water & dust protection',
         'Standard batteries included',
@@ -170,7 +169,6 @@ export const landing: LandingTranslation = {
     priceLink: 'See price',
     rows: [
       { feature: '360° amber LED ring', base: true, pro: true },
-      { feature: 'Light parameters per ECE R65 (IDIADA tests)', base: true, pro: true },
       { feature: 'Neodymium magnet base', base: true, pro: true },
       { feature: 'IP54 weatherproof', base: true, pro: true },
       { feature: 'Standard batteries included', base: true, pro: true },

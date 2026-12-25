@@ -80,7 +80,7 @@ export const landing: LandingTranslation = {
     ring: {
       badge: 'El corazón',
       title: 'Anillo LED 360°',
-      text: 'Luz de advertencia ámbar en todas direcciones. Los parámetros lumínicos cumplen ECE R65 – confirmado por ensayos de IDIADA.',
+      text: 'Luz de advertencia ámbar en todas direcciones, para que te vean por delante, por detrás y de lado.',
     },
     magnet: {
       title: 'Base magnética de neodimio',
@@ -113,7 +113,6 @@ export const landing: LandingTranslation = {
     imageAlt: 'QuickAlert BASE – seguridad comprobada',
     rows: [
       { label: 'Fuente de luz', value: 'Anillo LED 360°', sub: 'Ámbar' },
-      { label: 'Parámetros lumínicos', value: 'ECE R65', sub: 'según ensayos IDIADA' },
       { label: 'Fijación', value: 'Base de neodimio', sub: 'para superficies de acero' },
       { label: 'Protección', value: 'IP54', sub: 'salpicaduras y polvo' },
       { label: 'Alimentación', value: 'Pilas estándar', sub: 'alcalinas, incluidas' },
@@ -135,7 +134,7 @@ export const landing: LandingTranslation = {
       tagline: 'Protección inmediata – antes incluso de colocar el triángulo.',
       imageAlt: 'Luz de emergencia QuickAlert BASE',
       features: [
-        'Anillo LED ámbar 360° (ECE R65, según ensayos IDIADA)',
+        'Anillo LED ámbar 360°',
         'Base magnética de neodimio – fijación inmediata',
         'Protección IP54 contra salpicaduras y polvo',
         'Pilas estándar incluidas',
@@ -170,7 +169,6 @@ export const landing: LandingTranslation = {
     priceLink: 'Ver precio',
     rows: [
       { feature: 'Anillo LED ámbar 360°', base: true, pro: true },
-      { feature: 'Parámetros lumínicos ECE R65 (ensayos IDIADA)', base: true, pro: true },
       { feature: 'Base magnética de neodimio', base: true, pro: true },
       { feature: 'IP54 resistente', base: true, pro: true },
       { feature: 'Pilas estándar incluidas', base: true, pro: true },

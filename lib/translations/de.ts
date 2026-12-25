@@ -168,7 +168,7 @@ export const de = {
       price: "26,99€",
       period: "/ einmalig",
       features: [
-        "ECE R65 zertifizierter LED-Ring",
+        "360° Amber-LED-Ring",
         "Magnet-Halterung (220 km/h)",
         "IP65 Wasserdicht & Staubfest",
         "3x AAA Batterien – überall erhältlich",
