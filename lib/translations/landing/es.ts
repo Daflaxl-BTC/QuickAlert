@@ -20,7 +20,7 @@ export const landing: LandingTranslation = {
     titleA: 'Visible antes de que sea',
     titleAccent: 'demasiado tarde',
     titleB: '.',
-    text: 'La luz de emergencia LED magnética para el techo del coche. Sacas la mano por la ventanilla, la colocas, la enciendes – y el tráfico que viene detrás ve el peligro sin que pises la calzada.',
+    text: 'La luz de emergencia LED magnética para el techo del coche. Sacas la mano por la ventanilla, la colocas y la enciendes: la luz ámbar en todas direcciones llama la atención sobre tu vehículo.',
     ctaPrimary: 'BASE en Amazon',
     ctaSecondary: 'Comparar modelos',
     trust: ['Base magnética de neodimio', 'Anillo LED 360°', 'IP54 resistente'],
@@ -38,23 +38,23 @@ export const landing: LandingTranslation = {
       'Sin herramientas',
       'Sin app',
       'Pilas estándar',
-      'Noche, lluvia y niebla',
+      'Con linterna (BASE)',
     ],
   },
 
   problem: {
     label: 'El problema',
     textA: 'Colocar un triángulo significa bajarse del coche y caminar 150 metros o más junto a la calzada – de noche, bajo la lluvia, al lado de tráfico a 120 km/h.',
-    textB: 'QuickAlert le da la vuelta. La señal está donde estás tú –',
+    textB: 'QuickAlert ayuda en los minutos previos. La luz está donde estás tú:',
     textAccent: 'en el techo.',
     statsTitle: 'La realidad en cifras (Alemania, 2024)',
-    link: 'Por qué el triángulo por sí solo no basta',
+    link: 'Lo que cuenta en los primeros minutos',
   },
 
   steps: {
     label: 'Cómo funciona',
     titleA: 'Tres gestos.',
-    titleB: 'Sin caminar por la zona de peligro.',
+    titleB: 'Después, sigue las normas de tu país.',
     items: [
       {
         title: 'Siempre a mano',
@@ -66,25 +66,25 @@ export const landing: LandingTranslation = {
       },
       {
         title: 'Encender',
-        text: 'Una pulsación y el anillo LED ámbar avisa en todas direcciones – visible desde lejos.',
+        text: 'Una pulsación y el anillo LED ámbar parpadea en todas direcciones.',
       },
     ],
-    note: 'En Alemania el triángulo sigue siendo obligatorio. QuickAlert hace que te vean antes de colocarlo.',
+    note: 'En Alemania el triángulo sigue siendo obligatorio y hay que colocarlo siempre. QuickAlert no lo sustituye.',
   },
 
   features: {
     label: 'Tecnología',
-    titleA: 'Hecha para el momento',
-    titleB: 'en que todo sale mal.',
-    intro: 'Sin artificios, sin montaje. Un dispositivo robusto que simplemente funciona cuando importa.',
+    titleA: 'Pocas piezas,',
+    titleB: 'una función clara.',
+    intro: 'Sin montaje, sin herramientas, sin app. Colocar y encender.',
     ring: {
       badge: 'El corazón',
       title: 'Anillo LED 360°',
-      text: 'Luz de advertencia ámbar en todas direcciones, para que te vean por delante, por detrás y de lado.',
+      text: 'Luz ámbar intermitente en todas direcciones: hacia delante, hacia atrás y a los lados.',
     },
     magnet: {
       title: 'Base magnética de neodimio',
-      text: 'Se sujeta con firmeza al techo de acero. Probada con una carga de viento de 180 Pa.',
+      text: 'Se sujeta al acero con el vehículo parado. Carga de viento de hasta 180 Pa según el fabricante. Retírala antes de arrancar.',
     },
     weather: {
       title: 'IP54 resistente',
@@ -92,7 +92,7 @@ export const landing: LandingTranslation = {
     },
     battery: {
       title: 'Pilas estándar',
-      text: 'Pilas alcalinas estándar, incluidas. Sin cargas, sin batería vacía en el peor momento.',
+      text: 'Pilas alcalinas estándar, incluidas. Sin cargas. Compruébalas con regularidad.',
     },
     compact: {
       title: 'Tamaño guantera',
@@ -107,31 +107,31 @@ export const landing: LandingTranslation = {
 
   specs: {
     label: 'En detalle',
-    titleA: 'Tecnología que simplemente',
-    titleB: 'funciona cuando importa.',
-    text: 'Ensayada según normas europeas y documentada con certificados. Encontrarás todos los informes al final de esta página.',
-    imageAlt: 'QuickAlert BASE – seguridad comprobada',
+    titleA: 'Todos los datos',
+    titleB: 'de un vistazo.',
+    text: 'Para el modelo CH-400-2 hay informes de ensayo sobre compatibilidad electromagnética (EN IEC 55015, EN 61547) y sustancias restringidas (RoHS). Encontrarás todos los documentos al final de esta página.',
+    imageAlt: 'QuickAlert BASE con anillo LED 360° encendido',
     rows: [
       { label: 'Fuente de luz', value: 'Anillo LED 360°', sub: 'Ámbar' },
       { label: 'Fijación', value: 'Base de neodimio', sub: 'para superficies de acero' },
       { label: 'Protección', value: 'IP54', sub: 'salpicaduras y polvo' },
       { label: 'Alimentación', value: 'Pilas estándar', sub: 'alcalinas, incluidas' },
       { label: 'Temperatura de uso', value: '−10 °C a +50 °C', sub: 'todo el año' },
-      { label: 'Estabilidad al viento', value: '180 Pa', sub: 'probada' },
+      { label: 'Carga de viento', value: 'hasta 180 Pa', sub: 'según fabricante, en parado' },
     ],
   },
 
   models: {
     label: 'Modelos',
     titleA: 'Dos modelos.',
-    titleB: 'Un objetivo: que te vean.',
-    intro: 'BASE como protección adicional para Alemania. PRO como baliza V16 conectada para España.',
+    titleB: 'Dos funciones.',
+    intro: 'BASE sin conexión, PRO como baliza V16 conectada para España. Ninguna de las dos sustituye al triángulo en Alemania.',
     priceNote: 'Compra única · sin suscripción · el precio varía en Amazon',
     priceLabel: 'Precio actual en Amazon',
     base: {
-      country: 'Alemania',
+      country: 'Sin conexión',
       name: 'QuickAlert BASE',
-      tagline: 'Protección inmediata – antes incluso de colocar el triángulo.',
+      tagline: 'Luz ámbar en todas direcciones y linterna para averías.',
       imageAlt: 'Luz de emergencia QuickAlert BASE',
       features: [
         'Anillo LED ámbar 360°',
@@ -146,10 +146,10 @@ export const landing: LandingTranslation = {
       badge: 'Conectada',
       country: 'España',
       name: 'QuickAlert PRO',
-      tagline: 'V16 conectada – sustituye al triángulo en España.',
+      tagline: 'V16 conectada: sustituye al triángulo en los vehículos matriculados en España.',
       imageAlt: 'QuickAlert PRO con embalaje',
       features: [
-        'Todas las funciones de BASE',
+        'Anillo LED ámbar 360° y base magnética',
         'Módulo GPS integrado',
         'Aviso automático a la DGT 3.0',
         '12 años de eSIM incluidos',
@@ -164,7 +164,7 @@ export const landing: LandingTranslation = {
     label: 'Comparativa',
     title: '¿BASE o PRO?',
     feature: 'Función',
-    market: 'Mercado',
+    market: 'Versión',
     price: 'Precio',
     priceLink: 'Ver precio',
     rows: [
@@ -172,6 +172,7 @@ export const landing: LandingTranslation = {
       { feature: 'Base magnética de neodimio', base: true, pro: true },
       { feature: 'IP54 resistente', base: true, pro: true },
       { feature: 'Pilas estándar incluidas', base: true, pro: true },
+      { feature: 'Linterna blanca', base: true, pro: false },
       { feature: 'Certificado V16 España (IDIADA PC26020115)', base: false, pro: true },
       { feature: 'Ubicación GPS a la DGT 3.0', base: false, pro: true },
       { feature: '12 años de eSIM incluidos', base: false, pro: true },
@@ -180,17 +181,17 @@ export const landing: LandingTranslation = {
 
   legal: {
     label: 'Normativa',
-    titleA: 'Todo claro.',
-    titleB: 'En ambos países.',
+    titleA: 'Dos países.',
+    titleB: 'Dos normas distintas.',
     germany: {
       name: 'Alemania',
-      text: 'El triángulo sigue siendo obligatorio (§ 53a StVZO). QuickAlert BASE es la protección adicional que se enciende al instante – antes de que puedas colocar el triángulo.',
+      text: 'El triángulo sigue siendo obligatorio (§ 53a StVZO). Ni QuickAlert BASE ni QuickAlert PRO lo sustituyen.',
     },
     spain: {
       name: 'España',
-      text: 'Desde el 01/01/2026 la baliza V16 conectada es obligatoria. QuickAlert PRO está certificada según IDIADA PC26020115 y avisa de la avería a la DGT 3.0 automáticamente.',
+      text: 'Desde el 01/01/2026 la baliza V16 conectada es obligatoria para los vehículos matriculados en España. QuickAlert PRO está certificada según IDIADA PC26020115 y avisa de la avería a la DGT 3.0 automáticamente.',
     },
-    certLink: 'Ver todos los certificados e informes',
+    certLink: 'Ver informes de ensayo y documentos',
   },
 
   faq: {
@@ -201,7 +202,7 @@ export const landing: LandingTranslation = {
     items: [
       {
         q: '¿QuickAlert sustituye al triángulo?',
-        a: 'En Alemania no: el triángulo sigue siendo obligatorio. QuickAlert BASE es la protección adicional que se enciende al instante – antes de colocar el triángulo. En España, la baliza V16 conectada sustituye al triángulo desde el 01/01/2026. Para eso está QuickAlert PRO.',
+        a: 'En Alemania no: el triángulo sigue siendo obligatorio. Colócalo siempre, aunque la luz ya esté encendida. En España, la baliza V16 conectada sustituye al triángulo desde el 01/01/2026 en los vehículos matriculados allí. Para eso está QuickAlert PRO.',
       },
       {
         q: '¿Puedo usar la BASE como V16 en España?',
@@ -209,7 +210,7 @@ export const landing: LandingTranslation = {
       },
       {
         q: '¿Qué pilas necesito?',
-        a: 'Pilas alcalinas estándar – vienen incluidas. El tipo exacto figura en el manual de instrucciones. Las encuentras en cualquier sitio y no hay batería recargable que esté vacía cuando la necesitas.',
+        a: 'Pilas alcalinas estándar – vienen incluidas. El tipo exacto figura en el manual de instrucciones. Comprueba las pilas cada seis meses y cámbialas a tiempo.',
       },
       {
         q: '¿El imán se sujeta en cualquier coche?',
@@ -221,7 +222,7 @@ export const landing: LandingTranslation = {
       },
       {
         q: '¿QuickAlert BASE es una baliza V16?',
-        a: 'No. La BASE es una luz de emergencia LED magnética para Alemania, sin GPS ni conexión con la DGT. Solo QuickAlert PRO es una baliza V16 conforme a la obligación española.',
+        a: 'No. La BASE es una luz de emergencia LED magnética sin GPS ni conexión con la DGT. Solo QuickAlert PRO es una baliza V16 conforme a la obligación española.',
       },
       {
         q: '¿Necesito una baliza V16 si viajo a España con un coche alemán?',
@@ -237,9 +238,9 @@ export const landing: LandingTranslation = {
   gallery: {
     label: 'El producto en detalle',
     titleA: 'Todo de un vistazo.',
-    titleB: 'Igual que en Amazon.',
-    intro: 'Las imágenes de nuestros anuncios en Amazon – con una breve explicación de cada detalle.',
-    tabBase: 'BASE · Alemania',
+    titleB: 'Imagen por imagen.',
+    intro: 'Las imágenes del producto con una breve explicación de cada detalle.',
+    tabBase: 'BASE',
     tabPro: 'PRO · España',
     prev: 'Imagen anterior',
     next: 'Imagen siguiente',
@@ -248,26 +249,22 @@ export const landing: LandingTranslation = {
     buyPro: 'Ver PRO en Amazon',
     base: [
       { title: 'QuickAlert BASE', text: 'La luz de emergencia con su embalaje – compacta, magnética y lista para usar.' },
-      { title: 'Seguridad comprobada', text: 'Informe PC21020060, marcado CE, IP54 y RoHS – ensayada de forma independiente y bien documentada.' },
-      { title: 'Compacta. A mano.', text: 'Cabe en la puerta o en la guantera. Con base magnética potente para el techo de acero.' },
-      { title: 'Lista en segundos', text: 'Cogerla, ponerla en el techo, encenderla. Sin montaje, sin caminar, sin esperas.' },
-      { title: 'Triángulo vs. QuickAlert', text: 'En lugar de caminar por la zona de peligro: en el techo en segundos y visible en todas direcciones. En Alemania el triángulo sigue siendo obligatorio.' },
+      { title: 'Anillo LED ámbar 360°', text: 'Luz ámbar intermitente en todas direcciones y linterna blanca en el segundo botón.' },
+      { title: 'Encendida en tres pasos', text: 'Cogerla, ponerla en el techo, encenderla. En Alemania, después hay que colocar el triángulo.' },
     ],
     pro: [
       { title: 'QuickAlert PRO', text: 'La baliza V16 conectada para España – con su embalaje.' },
-      { title: 'Una luz. Todas las direcciones.', text: 'Banda LED 360°, manejo con un solo botón, base magnética potente – GPS y eSIM integrados.' },
-      { title: 'Seguridad comprobada', text: 'IDIADA PC26020115, certificada para la DGT 3.0. Además IP54 y conformidad CE.' },
       { title: 'Compacta. A mano.', text: 'Cabe en cualquier guantera – siempre contigo cuando importa.' },
-      { title: 'Lista en segundos', text: 'Cogerla, ponerla en el techo, encenderla. Sin montaje, sin caminar.' },
+      { title: 'Encendida en tres pasos', text: 'Cogerla, ponerla en el techo, encenderla.' },
       { title: 'Avisa de la avería automáticamente', text: 'Ubicación GPS a la DGT 3.0 – sin app, sin smartphone. 12 años de eSIM incluidos.' },
       { title: 'Un botón. Visible al instante.', text: 'Pulsador rojo de encendido, número IDIADA grabado y logo QuickAlert en la parte superior.' },
     ],
   },
 
   cta: {
-    titleA: 'No esperes.',
-    titleB: 'Ve seguro.',
-    text: 'Guarda hoy QuickAlert en la guantera – para que te vean cuando importa.',
+    titleA: 'A mano',
+    titleB: 'en caso de avería.',
+    text: 'Guarda QuickAlert en la guantera, junto al chaleco reflectante y el manual.',
     primary: 'Comprar ahora en Amazon',
     secondary: 'Para distribuidores y flotas',
   },
@@ -282,7 +279,7 @@ export const landing: LandingTranslation = {
 
   videos: {
     label: 'Vídeo',
-    title: 'Lista en segundos.',
+    title: 'Así funciona la luz.',
     text: 'Mira cómo funciona QuickAlert: cogerla, colocarla, encenderla.',
   },
 

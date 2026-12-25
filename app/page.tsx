@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     absolute: 'Warnleuchte Auto: magnetische LED-Warnleuchte | QuickAlert',
   },
   description:
-    'Magnetische LED-Warnleuchte fürs Auto: aufs Dach, einschalten, gesehen werden, bevor das Warndreieck steht. Dazu die V16-Warnleuchte für Spanien.',
+    'Magnetische LED-Warnleuchte fürs Auto: aufs Dach setzen und einschalten. Mit Taschenlampe, IP54 und Batterien. Dazu die vernetzte V16-Warnleuchte für Spanien.',
   alternates: { canonical: '/' },
 }
 

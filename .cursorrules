@@ -72,7 +72,7 @@ brand-assets/  → Logo-Dateien (SVG, PDF)
 - ⚠️ Darf NICHT als „V16" oder „homologada" beworben werden (kein DGT-Listing)
 
 ### QuickAlert PRO (49€) — ES-Markt, V16 conectada
-- Alle BASE Features
+- 360° Amber-LED-Ring, Magnetfuß, IP54, ein Knopf (KEINE Taschenlampe, die hat nur die BASE)
 - Integriertes GPS-Modul
 - Automatische Cloud-Alarmierung an DGT 3.0
 - **12 Jahre eSIM** inklusive (Telefónica IoT-Vertrag)
@@ -90,10 +90,18 @@ brand-assets/  → Logo-Dateien (SVG, PDF)
 ### Pflicht-Specs
 - Stromversorgung: BASE 3× AAA (LR03), PRO 3× AA (LR6)
 - IP-Klasse: IP54 (laut IDIADA — falls Hersteller höhere Klasse zertifiziert, Datenblatt prüfen)
-- Wind-Stabilität: 180 Pa getestet (220 km/h Marketing-Claim ohne separaten Test → vermeiden)
-- Sichtbarkeit: niemals konkrete km-Angaben ohne Beleg → „auch aus großer Entfernung sichtbar"
+- Windlast: "laut Hersteller bis 180 Pa", nur am stehenden Fahrzeug (nie km/h oder Fahrtwind)
+- Sichtbarkeit: niemals konkrete km-Angaben ohne Beleg → „blinkt in alle Richtungen"
 - Betriebstemperatur: −10 °C bis +50 °C
 - Gewicht: BASE ~120 g, PRO ~210 g (laut Amazon-Bildern; vor Verwendung pruefen)
+
+### Verbotene Aussagen (Abmahnschutz, Stand 25.12.2026)
+- "Geprüfte Sicherheit" oder "geprüft nach europäischen Standards" (GS-Zeichen fehlt)
+- CE-Kennzeichnung als Werbe- oder Qualitätsaussage
+- "erlaubt", "zulässig" oder "zugelassen" in Deutschland: weder BASE noch PRO hat eine deutsche Bauartgenehmigung (§§ 22a, 53a Abs. 3 StVZO)
+- Sicherheitsversprechen wie "damit du gesehen wirst", "kein Fußweg", "kein Aussteigen", "bei Nacht, Regen und Nebel"
+- Statistiken ohne auffindbare Quelle
+- Immer dazusagen: Das Warndreieck bleibt in Deutschland Pflicht und muss aufgestellt werden
 
 ## Dark Mode vs Light Mode
 

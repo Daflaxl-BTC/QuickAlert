@@ -4,7 +4,7 @@
 
 ## Produkte
 
-- QuickAlert BASE: magnetische LED-Warnleuchte für Deutschland. 360° Amber-LED-Ring, Neodym-Magnetfuß, IP54, Standard-Batterien inklusive. Keine V16-Warnleuchte, kein GPS. Zusätzliche Absicherung zum Warndreieck, das in Deutschland Pflicht bleibt (§ 53a StVZO). Amazon: https://www.amazon.de/dp/B0HFGL3YC5
+- QuickAlert BASE: magnetische LED-Warnleuchte ohne Vernetzung. 360° Amber-LED-Ring, Neodym-Magnetfuß, IP54, Standard-Batterien inklusive. Keine V16-Warnleuchte, kein GPS. Ersetzt das Warndreieck nicht, das in Deutschland Pflicht bleibt (§ 53a StVZO). Amazon: https://www.amazon.de/dp/B0HFGL3YC5
 - QuickAlert PRO: vernetzte V16-Warnleuchte (V16 conectada) für Spanien. Zertifiziert nach IDIADA PC26020115, automatische GPS-Standortmeldung an die DGT 3.0, 12 Jahre eSIM inklusive. In Spanien seit 01.01.2026 Pflicht für dort zugelassene Fahrzeuge. Amazon: https://www.amazon.de/dp/B0HFGRRV8D
 
 ## Ratgeber

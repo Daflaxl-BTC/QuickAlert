@@ -20,7 +20,7 @@ export const landing: LandingTranslation = {
     titleA: 'Seen before it’s',
     titleAccent: 'too late',
     titleB: '.',
-    text: 'The magnetic LED warning light for your car roof. Reach out of the window, place it, switch it on – and the traffic behind you sees the hazard without you ever stepping onto the road.',
+    text: 'The magnetic LED warning light for your car roof. Reach out of the window, place it, switch it on: the amber all-round light draws attention to your vehicle before the warning triangle is in place.',
     ctaPrimary: 'BASE on Amazon',
     ctaSecondary: 'Compare models',
     trust: ['Neodymium magnet base', '360° LED ring', 'IP54 weatherproof'],
@@ -38,23 +38,23 @@ export const landing: LandingTranslation = {
       'No tools',
       'No app',
       'Standard batteries',
-      'Night, rain & fog',
+      'Built-in torch (BASE)',
     ],
   },
 
   problem: {
     label: 'The problem',
     textA: 'Setting up a warning triangle means getting out and walking 150 metres or more along the carriageway – in the dark, in the rain, next to traffic doing 120 km/h.',
-    textB: 'QuickAlert turns that around. The warning sits where you are –',
+    textB: 'QuickAlert helps in the minutes before that. The light sits where you are:',
     textAccent: 'on the roof.',
     statsTitle: 'The reality in numbers (Germany, 2024)',
-    link: 'Why the warning triangle alone is not enough',
+    link: 'What matters in the first few minutes',
   },
 
   steps: {
     label: 'How it works',
     titleA: 'Three moves.',
-    titleB: 'No walk into the danger zone.',
+    titleB: 'Then set up the warning triangle.',
     items: [
       {
         title: 'Within reach',
@@ -66,25 +66,25 @@ export const landing: LandingTranslation = {
       },
       {
         title: 'Switch it on',
-        text: 'One press and the amber LED ring warns in every direction – visible from far away.',
+        text: 'One press and the amber LED ring flashes in every direction.',
       },
     ],
-    note: 'In Germany the warning triangle remains mandatory. QuickAlert makes sure you are seen before it is in place.',
+    note: 'In Germany the warning triangle remains mandatory and must always be set up. QuickAlert does not replace it.',
   },
 
   features: {
     label: 'Technology',
-    titleA: 'Built for the moment',
-    titleB: 'when everything goes wrong.',
-    intro: 'No gimmicks, no setup. A rugged device that simply works when it matters.',
+    titleA: 'Few parts,',
+    titleB: 'one clear job.',
+    intro: 'No assembly, no tools, no app. Put it on the roof and switch it on.',
     ring: {
       badge: 'The core',
       title: '360° LED ring',
-      text: 'Amber warning light in every direction, so you can be seen from the front, the rear and the side.',
+      text: 'Amber flashing light in every direction: to the front, the rear and the sides.',
     },
     magnet: {
       title: 'Neodymium magnet base',
-      text: 'Holds securely on a steel roof. Tested at a wind load of 180 Pa.',
+      text: 'Holds on steel while the vehicle is stationary. Wind load up to 180 Pa according to the manufacturer. Remove before driving off.',
     },
     weather: {
       title: 'IP54 weatherproof',
@@ -92,7 +92,7 @@ export const landing: LandingTranslation = {
     },
     battery: {
       title: 'Standard batteries',
-      text: 'Standard alkaline batteries, included. No charging, no flat battery when it counts.',
+      text: 'Standard alkaline batteries, included. No charging. Please check them regularly.',
     },
     compact: {
       title: 'Glovebox size',
@@ -107,31 +107,31 @@ export const landing: LandingTranslation = {
 
   specs: {
     label: 'In detail',
-    titleA: 'Technology that simply',
-    titleB: 'works when it matters.',
-    text: 'Tested to European standards and documented with certificates. You will find all reports at the bottom of this page.',
-    imageAlt: 'QuickAlert BASE – tested safety',
+    titleA: 'All the data',
+    titleB: 'at a glance.',
+    text: 'For model CH-400-2 there are test reports on electromagnetic compatibility (EN IEC 55015, EN 61547) and restricted substances (RoHS). You will find all documents at the bottom of this page.',
+    imageAlt: 'QuickAlert BASE with glowing 360° LED ring',
     rows: [
       { label: 'Light source', value: '360° LED ring', sub: 'Amber' },
       { label: 'Mounting', value: 'Neodymium magnet base', sub: 'for steel surfaces' },
       { label: 'Protection', value: 'IP54', sub: 'splash water & dust' },
       { label: 'Power', value: 'Standard batteries', sub: 'alkaline, included' },
       { label: 'Operating temperature', value: '−10 °C to +50 °C', sub: 'all year round' },
-      { label: 'Wind stability', value: '180 Pa', sub: 'tested' },
+      { label: 'Wind load', value: 'up to 180 Pa', sub: 'manufacturer data, stationary' },
     ],
   },
 
   models: {
     label: 'Models',
     titleA: 'Two models.',
-    titleB: 'One goal: being seen.',
-    intro: 'BASE as extra protection for Germany. PRO as the connected V16 warning light for Spain.',
+    titleB: 'Two jobs.',
+    intro: 'BASE without connectivity, PRO as the connected V16 warning light for Spain. Neither replaces the warning triangle in Germany.',
     priceNote: 'One-off purchase · no subscription · price changes on Amazon',
     priceLabel: 'Current price on Amazon',
     base: {
-      country: 'Germany',
+      country: 'Not connected',
       name: 'QuickAlert BASE',
-      tagline: 'Instant protection – before the warning triangle is even set up.',
+      tagline: 'Amber all-round light and torch for breakdowns.',
       imageAlt: 'QuickAlert BASE warning light',
       features: [
         '360° amber LED ring',
@@ -146,10 +146,10 @@ export const landing: LandingTranslation = {
       badge: 'Connected',
       country: 'Spain',
       name: 'QuickAlert PRO',
-      tagline: 'V16 conectada – replaces the warning triangle in Spain.',
+      tagline: 'V16 conectada: replaces the warning triangle for vehicles registered in Spain.',
       imageAlt: 'QuickAlert PRO with packaging',
       features: [
-        'Everything in BASE',
+        '360° amber LED ring and magnet base',
         'Integrated GPS module',
         'Automatic reporting to DGT 3.0',
         '12 years of eSIM included',
@@ -164,7 +164,7 @@ export const landing: LandingTranslation = {
     label: 'Comparison',
     title: 'BASE or PRO?',
     feature: 'Feature',
-    market: 'Market',
+    market: 'Version',
     price: 'Price',
     priceLink: 'See price',
     rows: [
@@ -172,6 +172,7 @@ export const landing: LandingTranslation = {
       { feature: 'Neodymium magnet base', base: true, pro: true },
       { feature: 'IP54 weatherproof', base: true, pro: true },
       { feature: 'Standard batteries included', base: true, pro: true },
+      { feature: 'White torch', base: true, pro: false },
       { feature: 'V16 certificate Spain (IDIADA PC26020115)', base: false, pro: true },
       { feature: 'GPS location reporting to DGT 3.0', base: false, pro: true },
       { feature: '12 years of eSIM included', base: false, pro: true },
@@ -180,17 +181,17 @@ export const landing: LandingTranslation = {
 
   legal: {
     label: 'Regulations',
-    titleA: 'Clearly regulated.',
-    titleB: 'In both countries.',
+    titleA: 'Two countries.',
+    titleB: 'Two different rules.',
     germany: {
       name: 'Germany',
-      text: 'The warning triangle remains mandatory (§ 53a StVZO). QuickAlert BASE is the additional protection that lights up instantly – before you can set up the triangle.',
+      text: 'The warning triangle remains mandatory (§ 53a StVZO). Neither QuickAlert BASE nor QuickAlert PRO replaces it.',
     },
     spain: {
       name: 'Spain',
-      text: 'Since 01/01/2026 the connected V16 warning light is mandatory. QuickAlert PRO is certified under IDIADA PC26020115 and reports the breakdown to DGT 3.0 automatically.',
+      text: 'Since 01/01/2026 the connected V16 warning light is mandatory for vehicles registered there. QuickAlert PRO is certified under IDIADA PC26020115 and reports the breakdown to DGT 3.0 automatically.',
     },
-    certLink: 'View all certificates & reports',
+    certLink: 'View test reports and documents',
   },
 
   faq: {
@@ -201,7 +202,7 @@ export const landing: LandingTranslation = {
     items: [
       {
         q: 'Does QuickAlert replace the warning triangle?',
-        a: 'Not in Germany: the warning triangle remains mandatory. QuickAlert BASE is the additional protection that lights up instantly – before the triangle is in place. In Spain, the connected V16 light has replaced the warning triangle since 01/01/2026. That is what QuickAlert PRO is made for.',
+        a: 'Not in Germany: the warning triangle remains mandatory. Always set it up, even if the light is already flashing. In Spain, the connected V16 light has replaced the warning triangle since 01/01/2026 for vehicles registered there. That is what QuickAlert PRO is made for.',
       },
       {
         q: 'Can I use the BASE as a V16 in Spain?',
@@ -209,7 +210,7 @@ export const landing: LandingTranslation = {
       },
       {
         q: 'Which batteries do I need?',
-        a: 'Standard alkaline batteries – they are included in the box. You will find the exact type in the user manual. Replacements are available everywhere, and there is no rechargeable battery that is flat when you need it.',
+        a: 'Standard alkaline batteries – they are included in the box. You will find the exact type in the user manual. Check the batteries every six months and replace them in good time.',
       },
       {
         q: 'Does the magnet hold on every car?',
@@ -221,7 +222,7 @@ export const landing: LandingTranslation = {
       },
       {
         q: 'Is QuickAlert BASE a V16 warning light?',
-        a: 'No. BASE is a magnetic LED warning light for Germany without GPS or DGT connection. Only QuickAlert PRO is a V16 light under the Spanish requirement.',
+        a: 'No. BASE is a magnetic LED warning light without GPS or DGT connection. Only QuickAlert PRO is a V16 light under the Spanish requirement.',
       },
       {
         q: 'Do I need a V16 light on holiday in Spain?',
@@ -237,9 +238,9 @@ export const landing: LandingTranslation = {
   gallery: {
     label: 'Product in detail',
     titleA: 'Everything at a glance.',
-    titleB: 'Just like on Amazon.',
-    intro: 'The product images from our Amazon listings – with a short explanation for every detail.',
-    tabBase: 'BASE · Germany',
+    titleB: 'Image by image.',
+    intro: 'The product images with a short explanation for every detail.',
+    tabBase: 'BASE',
     tabPro: 'PRO · Spain',
     prev: 'Previous image',
     next: 'Next image',
@@ -248,26 +249,22 @@ export const landing: LandingTranslation = {
     buyPro: 'View PRO on Amazon',
     base: [
       { title: 'QuickAlert BASE', text: 'The emergency warning light with its packaging – compact, magnetic and ready to use.' },
-      { title: 'Tested safety', text: 'Test report PC21020060, CE marking, IP54 and RoHS – independently tested and properly documented.' },
-      { title: 'Compact. Within reach.', text: 'Small enough for the door pocket or glovebox. With a strong magnet base for the steel roof.' },
-      { title: 'Ready in seconds', text: 'Grab it, put it on the roof, switch it on. No setting up, no walking, no waiting.' },
-      { title: 'Warning triangle vs. QuickAlert', text: 'Instead of walking into the danger zone: on the roof in seconds and visible all around. The triangle is still mandatory in Germany.' },
+      { title: '360° amber LED ring', text: 'Amber flashing light in every direction, plus a white torch on the second button.' },
+      { title: 'Switched on in three steps', text: 'Grab it, put it on the roof, switch it on. Then set up the warning triangle.' },
     ],
     pro: [
       { title: 'QuickAlert PRO', text: 'The connected V16 warning light for Spain – with its packaging.' },
-      { title: 'One light. Every direction.', text: '360° LED light band, one-button operation, strong magnet base – GPS and eSIM built in.' },
-      { title: 'Tested safety', text: 'IDIADA PC26020115, certified for DGT 3.0. Plus IP54 and CE conformity.' },
       { title: 'Compact. Within reach.', text: 'Fits in any glovebox – always with you when it matters.' },
-      { title: 'Ready in seconds', text: 'Grab it, put it on the roof, switch it on. No setting up, no walking.' },
+      { title: 'Switched on in three steps', text: 'Grab it, put it on the roof, switch it on.' },
       { title: 'Reports your breakdown automatically', text: 'GPS location reporting to DGT 3.0 – no app, no smartphone. 12 years of eSIM included.' },
       { title: 'One button. Instantly visible.', text: 'Red on/off button, engraved IDIADA test number and QuickAlert branding on top.' },
     ],
   },
 
   cta: {
-    titleA: 'Don’t wait.',
-    titleB: 'Be safe.',
-    text: 'Put QuickAlert in your glovebox today – so you are seen when it matters.',
+    titleA: 'Within reach',
+    titleB: 'when you break down.',
+    text: 'Keep QuickAlert in your glovebox, right next to your safety vest and the user manual.',
     primary: 'Buy now on Amazon',
     secondary: 'For dealers & fleets',
   },
@@ -282,7 +279,7 @@ export const landing: LandingTranslation = {
 
   videos: {
     label: 'Video',
-    title: 'Ready in seconds.',
+    title: 'How the light works.',
     text: 'See how QuickAlert works: grab it, place it, switch it on.',
   },
 
