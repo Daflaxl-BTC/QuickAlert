@@ -187,7 +187,7 @@ export default function Page() {
             product="base"
             market="Für Deutschland · Zusätzliche Absicherung"
             name="QuickAlert BASE"
-            text="Magnetische LED-Warnleuchte fürs Auto: Lichtparameter nach ECE R65 (laut IDIADA-Tests), IP54, Standard-Batterien inklusive."
+            text="Magnetische LED-Warnleuchte fürs Auto: 360° Amber-LED-Ring, IP54, Standard-Batterien inklusive."
             cta="BASE bei Amazon ansehen"
           />
           <p>

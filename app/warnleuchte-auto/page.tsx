@@ -130,7 +130,7 @@ export default function Page() {
         <Section title="Worauf du beim Kauf einer LED-Warnleuchte achten solltest">
           <BulletList
             items={[
-              <><strong>Geprüfte Lichtwerte:</strong> Lichtfarbe und Lichtstärke sollten einer anerkannten Norm entsprechen, etwa ECE R65. Bei QuickAlert BASE bestätigen das Tests bei IDIADA.</>,
+              <><strong>Rundum sichtbares Licht:</strong> Ein gelbes Warnlicht mit 360° Abstrahlung ist aus jeder Richtung zu sehen, auch wenn das Auto schräg steht.</>,
               <><strong>Starker Magnetfuß:</strong> Neodym-Magnete haften sofort und halten auch bei starkem Fahrtwind. Achte auf eine geprüfte Windlast, bei QuickAlert BASE 180 Pa.</>,
               <><strong>Schutzart:</strong> Mindestens IP54, also Schutz gegen Spritzwasser und Staub.</>,
               <><strong>Batterie statt Akku:</strong> Batterien halten im Handschuhfach über lange Zeit ihre Ladung. Ein Akku ist im Ernstfall oft leer.</>,
@@ -143,7 +143,7 @@ export default function Page() {
             product="base"
             market="Für Deutschland"
             name="QuickAlert BASE"
-            text="360° Amber-LED-Ring, Lichtparameter nach ECE R65 (laut IDIADA-Tests), Neodym-Magnetfuß, IP54, Standard-Batterien inklusive."
+            text="360° Amber-LED-Ring, Neodym-Magnetfuß, IP54, Standard-Batterien inklusive."
             cta="BASE bei Amazon kaufen"
           />
         </Section>

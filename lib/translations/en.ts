@@ -168,7 +168,7 @@ export const en = {
       price: "€26.99",
       period: "/ one-time",
       features: [
-        "ECE R65 certified LED ring",
+        "360° amber LED ring",
         "Magnetic mount (220 km/h)",
         "IP65 waterproof & dustproof",
         "3x AAA batteries – available everywhere",

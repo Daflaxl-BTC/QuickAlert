@@ -80,7 +80,7 @@ export const landing = {
     ring: {
       badge: 'Herzstück',
       title: '360° LED-Ring',
-      text: 'Amber-Warnlicht in alle Richtungen. Die Lichtparameter erfüllen ECE R65 – bestätigt durch Tests bei IDIADA.',
+      text: 'Amber-Warnlicht in alle Richtungen. So bist du von vorn, von hinten und von der Seite zu sehen.',
     },
     magnet: {
       title: 'Neodym-Magnetfuß',
@@ -113,7 +113,6 @@ export const landing = {
     imageAlt: 'QuickAlert BASE – geprüfte Sicherheit',
     rows: [
       { label: 'Lichtquelle', value: '360° LED-Ring', sub: 'Amber' },
-      { label: 'Lichtparameter', value: 'ECE R65', sub: 'laut IDIADA-Tests' },
       { label: 'Befestigung', value: 'Neodym-Magnetfuß', sub: 'für Stahlflächen' },
       { label: 'Schutzart', value: 'IP54', sub: 'Spritzwasser & Staub' },
       { label: 'Stromversorgung', value: 'Standard-Batterien', sub: 'Alkaline, inklusive' },
@@ -135,7 +134,7 @@ export const landing = {
       tagline: 'Die schnelle Absicherung – noch bevor das Warndreieck steht.',
       imageAlt: 'QuickAlert BASE – LED-Warnleuchte fürs Auto mit Magnetfuß',
       features: [
-        '360° Amber-LED-Ring (ECE R65, laut IDIADA-Tests)',
+        '360° Amber-LED-Ring',
         'Neodym-Magnetfuß – haftet sofort',
         'IP54 Spritzwasser- & Staubschutz',
         'Standard-Batterien inklusive',
@@ -170,7 +169,6 @@ export const landing = {
     priceLink: 'Preis ansehen',
     rows: [
       { feature: '360° Amber-LED-Ring', base: true, pro: true },
-      { feature: 'Lichtparameter nach ECE R65 (laut IDIADA)', base: true, pro: true },
       { feature: 'Neodym-Magnetfuß', base: true, pro: true },
       { feature: 'IP54 wetterfest', base: true, pro: true },
       { feature: 'Standard-Batterien inklusive', base: true, pro: true },
