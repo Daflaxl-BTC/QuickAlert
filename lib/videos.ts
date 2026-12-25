@@ -5,11 +5,8 @@
  * Ein Video erscheint auf der Website und in den strukturierten Daten (VideoObject)
  * nur, wenn beide Dateien beim Build vorhanden sind – fehlende Dateien brechen nichts.
  *
- * Quelle der Inhalte: Amazon-Produktvideos vom 15.11.2026 und Instagram-Reel
- * (Notion: „Amazon Ads & Coupon Q4 2026“ › Produktvideos).
- *
- * Stand 25.12.2026: BASE- und PRO-Video entfernt. Sie zeigen "Geprüfte Sicherheit", CE als Werbung,
- * "sichtbar bis zu 1 km" und den Vergleich mit dem Warndreieck. Erst nach Neuschnitt wieder ablegen.
+ * Stand 25.12.2026: BASE- und PRO-Video neu gebaut, nur mit Angaben aus den Bedienungsanleitungen.
+ * Die Fassungen vom 15.11.2026 nicht mehr verwenden (GS-Wortlaut, CE als Werbung, Reichweitenangabe).
  */
 
 import { SITE_URL } from '@/lib/seo'
@@ -34,9 +31,9 @@ export const VIDEO_CATALOG: SiteVideo[] = [
     poster: '/videos/quickalert-base.jpg',
     title: 'QuickAlert BASE: 360° Warnlicht mit Magnetfuß',
     description:
-      'Die magnetische LED-Warnleuchte fürs Auto im Überblick: 360°-Warnlicht in Amber, weiße Taschenlampe, starker Magnetfuß. Aus der Tür greifen, aufs Dach setzen, einschalten.',
-    duration: 'PT24S',
-    uploadDate: '2026-11-15',
+      'Die magnetische LED-Warnleuchte fürs Auto im Überblick: gelbes 360°-Blinklicht, weiße Taschenlampe, Magnetfuß für Stahlflächen, IP54. In Deutschland bleibt das Warndreieck Pflicht.',
+    duration: 'PT26S',
+    uploadDate: '2026-12-25',
     orientation: 'landscape',
     product: 'base',
   },
@@ -46,9 +43,9 @@ export const VIDEO_CATALOG: SiteVideo[] = [
     poster: '/videos/quickalert-pro.jpg',
     title: 'QuickAlert PRO: V16-Warnleuchte mit GPS',
     description:
-      'Die vernetzte V16-Warnleuchte für Spanien im Überblick: V16 nach DGT 3.0, GPS und Mobilfunk (NB-IoT), ein Knopf, sofort aktiv. Zertifiziert nach IDIADA PC26020115.',
-    duration: 'PT24S',
-    uploadDate: '2026-11-15',
+      'Die vernetzte V16-Warnleuchte für Spanien im Überblick: ein Knopf, Position per GPS, Meldung an DGT 3.0 in Spanien, V16-Zertifikat IDIADA PC26020115. In Deutschland bleibt das Warndreieck Pflicht.',
+    duration: 'PT32S',
+    uploadDate: '2026-12-25',
     orientation: 'landscape',
     product: 'pro',
   },
