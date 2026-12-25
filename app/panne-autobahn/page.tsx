@@ -8,7 +8,7 @@ import { YOUTUBE_VIDEOS, youtubeJsonLd } from '@/lib/youtube'
 import YouTubeEmbed from '@/components/YouTubeEmbed'
 
 const PATH = '/panne-autobahn'
-const UPDATED = '18.11.2026'
+const UPDATED = '25.12.2026'
 
 const TITLE = 'Panne auf der Autobahn: richtig verhalten'
 const DESCRIPTION =
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: PATH,
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: '/landing/amazon/base-06.jpg', width: 1400, height: 1400, alt: 'Warnleuchte bei Panne in drei Schritten aufs Autodach setzen' }],
+    images: [{ url: '/landing/amazon/base-schritte.jpg', width: 1400, height: 1400, alt: 'Warnleuchte bei Panne in drei Schritten aufs Autodach setzen' }],
   },
 }
 
@@ -42,14 +42,14 @@ const FAQ = [
   },
   {
     q: 'Hilft eine Warnleuchte bei einer Panne auf der Autobahn?',
-    a: 'Ja, als zusätzliche Absicherung. Eine magnetische LED-Warnleuchte auf dem Dach warnt sofort, während das Warndreieck erst 150 Meter hinter dem Fahrzeug aufgestellt werden muss. Das Warndreieck bleibt in Deutschland trotzdem Pflicht.',
+    a: 'Sie macht mit gelbem Blinklicht auf dein Fahrzeug aufmerksam, nimmt dir aber keine Pflicht ab: Warnblinker einschalten, Warnweste anziehen und Warndreieck aufstellen musst du trotzdem.',
   },
 ] as const
 
 const STEPS: [string, string][] = [
   ['Warnblinker einschalten und rechts ranfahren.', 'So weit wie möglich auf den Seitenstreifen, ideal hinter eine Ausfahrt oder in eine Nothaltebucht.'],
   ['Warnweste im Auto anziehen.', 'Bevor jemand aussteigt. Am besten liegt für jeden Insassen eine Weste griffbereit.'],
-  ['Warnleuchte aufs Dach setzen.', 'Durchs Fenster, ohne auszusteigen. Sie macht das Fahrzeug sofort rundum sichtbar.'],
+  ['Falls vorhanden: Warnleuchte aufs Dach setzen.', 'Durchs offene Fenster auf das Stahldach. Das Warndreieck ersetzt sie nicht.'],
   ['Auf der Beifahrerseite aussteigen und hinter die Leitplanke.', 'Alle Insassen, auch Kinder. Haustiere angeleint mitnehmen.'],
   ['Warndreieck aufstellen.', 'Hinter der Leitplanke gehen, mindestens 150 Meter, das sind etwa drei Leitpfosten.'],
   ['Hilfe rufen.', 'Pannenhilfe, Notrufsäule oder bei Verletzten sofort die 112. Hinter der Leitplanke warten.'],
@@ -65,7 +65,7 @@ export default function Page() {
             { name: 'Ratgeber', path: '/ratgeber' },
             { name: 'Panne auf der Autobahn', path: PATH },
           ]),
-          articleJsonLd({ path: PATH, title: TITLE, description: DESCRIPTION, image: '/landing/amazon/base-06.jpg' }),
+          articleJsonLd({ path: PATH, title: TITLE, description: DESCRIPTION, image: '/landing/amazon/base-schritte.jpg', modified: '2026-12-25' }),
           faqJsonLd(FAQ),
           youtubeJsonLd(YOUTUBE_VIDEOS.panne),
         ]}
@@ -81,7 +81,7 @@ export default function Page() {
       >
         <AnswerBox>
           <strong>Warnblinker an</strong>, auf den Seitenstreifen, <strong>Warnweste im Auto anziehen</strong>,
-          Warnleuchte aufs Dach, auf der Beifahrerseite aussteigen und <strong>hinter die Leitplanke</strong>. Dann
+          auf der Beifahrerseite aussteigen und <strong>hinter die Leitplanke</strong>. Dann
           das <strong>Warndreieck mindestens 150 Meter</strong> hinter dem Fahrzeug aufstellen und Hilfe rufen.
         </AnswerBox>
 
@@ -104,7 +104,7 @@ export default function Page() {
 
         <div className="overflow-hidden rounded-3xl border border-white/10">
           <Image
-            src="/landing/amazon/base-06.jpg"
+            src="/landing/amazon/base-schritte.jpg"
             alt="Warnleuchte bei Panne: QuickAlert BASE in drei Schritten aufs Autodach setzen und einschalten"
             width={1400}
             height={1400}
@@ -130,13 +130,13 @@ export default function Page() {
             items={[
               <><strong>Warndreieck</strong> und <strong>Warnweste</strong>: vorgeschrieben (§ 53a StVZO).</>,
               <><strong>Verbandkasten</strong>: vorgeschrieben, Haltbarkeit regelmäßig prüfen.</>,
-              <><strong>Magnetische Warnleuchte</strong>: nicht vorgeschrieben, aber die schnellste Absicherung in den ersten Minuten.</>,
+              <><strong>Magnetische Warnleuchte</strong>: nicht vorgeschrieben und kein Ersatz für das Warndreieck.</>,
               <><strong>Taschenlampe und Handy-Ladekabel</strong>: für Pannen bei Nacht.</>,
             ]}
           />
           <ProductCta
             product="base"
-            market="Für Deutschland · Zusätzliche Absicherung"
+            market="Ohne GPS · keine V16-Leuchte"
             name="QuickAlert BASE"
             text="Warnleuchte fürs Auto für den Pannenfall: 360°-LED-Ring, Neodym-Magnetfuß, Standard-Batterien inklusive."
             cta="BASE bei Amazon ansehen"

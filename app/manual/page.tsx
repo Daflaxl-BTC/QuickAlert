@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 }
 
 const PRODUCTS = {
-  base: { name: 'QuickAlert BASE', sub: 'Magnetische LED-Warnleuchte fürs Auto · Deutschland' },
+  base: { name: 'QuickAlert BASE', sub: 'Magnetische LED-Warnleuchte fürs Auto' },
   pro: { name: 'QuickAlert PRO', sub: 'Vernetzte V16-Warnleuchte · Spanien' },
 } as const
 

@@ -10,8 +10,8 @@ import { YOUTUBE_VIDEOS, youtubeJsonLd } from '@/lib/youtube'
 import YouTubeEmbed from '@/components/YouTubeEmbed'
 
 const PATH = '/v16-warnleuchte'
-const UPDATED = '18.11.2026'
-const UPDATED_ISO = '2026-11-18'
+const UPDATED = '25.12.2026'
+const UPDATED_ISO = '2026-12-25'
 
 const TITLE = 'V16-Warnleuchte: Pflicht, Regeln & Kaufhilfe'
 const DESCRIPTION =
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 const FAQ = [
   {
     q: 'Ist die V16-Warnleuchte in Deutschland Pflicht?',
-    a: 'Nein. In Deutschland bleibt das Warndreieck vorgeschrieben (§ 53a StVZO). Eine Warnleuchte kann zusätzlich eingesetzt werden, ersetzt das Warndreieck aber nicht.',
+    a: 'Nein. In Deutschland bleibt das Warndreieck vorgeschrieben (§ 53a StVZO). Eine Warnleuchte ersetzt es nicht.',
   },
   {
     q: 'Brauche ich als Urlauber mit deutschem Auto in Spanien eine V16-Leuchte?',
@@ -49,7 +49,7 @@ const FAQ = [
   },
   {
     q: 'Ist QuickAlert BASE eine V16-Warnleuchte?',
-    a: 'Nein. QuickAlert BASE hat weder GPS noch DGT-Anbindung und ist keine V16-Leuchte. Sie ist eine magnetische LED-Warnleuchte für Deutschland, die zusätzlich zum Warndreieck sofort Sichtbarkeit schafft.',
+    a: 'Nein. QuickAlert BASE hat weder GPS noch DGT-Anbindung und ist keine V16-Leuchte. Sie ist eine magnetische LED-Warnleuchte ohne Vernetzung und ersetzt das Warndreieck nicht.',
   },
 ] as const
 
@@ -70,7 +70,7 @@ export default function Page() {
             headline: TITLE,
             description: DESCRIPTION,
             inLanguage: 'de-DE',
-            datePublished: UPDATED_ISO,
+            datePublished: '2026-11-18',
             dateModified: UPDATED_ISO,
             mainEntityOfPage: `${SITE_URL}${PATH}`,
             image: `${SITE_URL}/landing/amazon/pro-01.jpg`,
@@ -89,7 +89,7 @@ export default function Page() {
         parent={{ name: 'Ratgeber', href: '/ratgeber' }}
         eyebrow="Ratgeber"
         title="V16-Warnleuchte: Was sie kann, wo sie Pflicht ist und was in Deutschland gilt"
-        lead="Seit dem 1. Januar 2026 ersetzt in Spanien die vernetzte V16-Warnleuchte das Warndreieck. Hier steht kompakt, was eine V16-Leuchte ausmacht, wen die Pflicht betrifft und welche Regeln in Deutschland gelten."
+        lead="Seit dem 1. Januar 2026 ersetzt in Spanien die vernetzte V16-Warnleuchte bei dort zugelassenen Fahrzeugen das Warndreieck. Hier steht kompakt, was eine V16-Leuchte ausmacht, wen die Pflicht betrifft und welche Regeln in Deutschland gelten."
         updated={UPDATED}
       >
         <AnswerBox>
@@ -97,7 +97,7 @@ export default function Page() {
           aufs Fahrzeugdach gesetzt wird. Der Fahrer muss dafür nicht an der Fahrbahn entlanglaufen. In{' '}
           <strong>Spanien</strong> ist seit 01.01.2026 die vernetzte Variante (<em>V16 conectada</em>) mit
           GPS-Meldung an die DGT 3.0 Pflicht. In <strong>Deutschland</strong> bleibt das Warndreieck vorgeschrieben;
-          eine Warnleuchte ist dort eine zusätzliche Absicherung.
+          eine Warnleuchte ersetzt es dort nicht.
         </AnswerBox>
 
         <div className="grid gap-4 sm:grid-cols-2">
@@ -105,9 +105,9 @@ export default function Page() {
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-zinc-500">Auto mit deutschem Kennzeichen</p>
             <p className="mt-2 text-lg font-semibold text-white">Keine V16 nötig</p>
             <p className="mt-2 text-[15px] leading-relaxed text-zinc-400">
-              Warndreieck bleibt Pflicht, auch im Spanien-Urlaub. Zusätzlich schnell sichtbar mit QuickAlert BASE.
+              Warndreieck bleibt Pflicht, auch im Spanien-Urlaub. Eine Warnleuchte ersetzt es nicht.
             </p>
-            <a href="#deutschland" className="mt-4 inline-block text-sm font-semibold text-[#F5A623] underline underline-offset-4">Zur BASE</a>
+            <a href="#deutschland" className="mt-4 inline-block text-sm font-semibold text-[#F5A623] underline underline-offset-4">Was in Deutschland gilt</a>
           </div>
           <div className="rounded-3xl border border-[#F5A623]/30 bg-[#121318] p-6">
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-zinc-500">Auto mit spanischer Zulassung</p>
@@ -123,13 +123,13 @@ export default function Page() {
           <p>
             Der Name stammt aus der spanischen Fahrzeugordnung, die das Vorwarnsignal unter der Kennung „V-16“ führt.
             Gemeint ist eine batteriebetriebene Leuchte mit gelbem Rundum-Blinklicht, die per Magnetfuß auf dem Dach
-            haftet und den nachfolgenden Verkehr frühzeitig warnt.
+            haftet und auf das stehende Fahrzeug aufmerksam macht.
           </p>
-          <p>Gegenüber dem Warndreieck hat sie drei Vorteile:</p>
+          <p>Vom Warndreieck unterscheidet sie sich in drei Punkten:</p>
           <BulletList
             items={[
-              <><strong>Kein Fußweg in die Gefahrenzone:</strong> Die Leuchte wird durchs Fenster aufs Dach gesetzt, oft ohne auszusteigen.</>,
-              <><strong>Sofort sichtbar:</strong> Ein Knopfdruck genügt, das Licht warnt rundum und auch bei Nacht, Regen oder Nebel.</>,
+              <><strong>Position:</strong> Die Leuchte sitzt auf dem Fahrzeugdach, das Warndreieck steht mit Abstand hinter dem Fahrzeug.</>,
+              <><strong>Eigenes Licht:</strong> Sie blinkt auf Knopfdruck in alle Richtungen, das Warndreieck reflektiert fremdes Licht.</>,
               <><strong>Vernetzt (nur V16 conectada):</strong> Der Standort wird automatisch an die Verkehrsplattform gemeldet.</>,
             ]}
           />
@@ -178,14 +178,12 @@ export default function Page() {
             darauf verzichtet, riskiert ein Verwarnungsgeld.
           </p>
           <p>
-            Sinnvoll ist eine Warnleuchte trotzdem: Sie leuchtet in dem Moment, in dem die Gefahr am größten ist, also
-            bevor das Warndreieck in 100 bis 150 Metern Entfernung steht. Für Deutschland gibt es deshalb{' '}
-            <strong>QuickAlert BASE</strong>: dieselbe magnetische Bauform mit 360°-LED-Ring, ohne GPS und ohne
-            V16-Zulassung, als zusätzliche Absicherung.
+            <strong>QuickAlert BASE</strong> hat dieselbe magnetische Bauform mit 360°-LED-Ring, aber weder GPS noch
+            V16-Zulassung. Stell das Warndreieck auch dann auf, wenn die Leuchte schon blinkt.
           </p>
           <ProductCta
             product="base"
-            market="Für Deutschland · Zusätzliche Absicherung"
+            market="Ohne GPS · keine V16-Leuchte"
             name="QuickAlert BASE"
             text="Magnetische LED-Warnleuchte fürs Auto: 360° Amber-LED-Ring, IP54, Standard-Batterien inklusive."
             cta="BASE bei Amazon ansehen"
@@ -222,7 +220,7 @@ export default function Page() {
               </thead>
               <tbody className="divide-y divide-white/[0.06]">
                 {[
-                  ['Markt', 'Deutschland', 'Spanien'],
+                  ['Warndreieck in Deutschland', 'bleibt Pflicht', 'bleibt Pflicht'],
                   ['360° Amber-LED-Ring', 'Ja', 'Ja'],
                   ['Neodym-Magnetfuß, IP54', 'Ja', 'Ja'],
                   ['V16 conectada (IDIADA PC26020115)', 'Nein', 'Ja'],

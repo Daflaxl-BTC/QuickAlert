@@ -20,7 +20,7 @@ export const landing = {
     titleAccent: 'zu spät',
     // Fuehrendes Leerzeichen ist Absicht (EN endet direkt mit Punkt)
     titleB: ' ist.',
-    text: 'Die magnetische LED-Warnleuchte fürs Auto – direkt aufs Dach. Aus dem Fenster greifen, aufsetzen, einschalten – und der Verkehr hinter dir sieht die Gefahr, ohne dass du die Fahrbahn betrittst.',
+    text: 'Die magnetische LED-Warnleuchte fürs Auto, direkt aufs Dach. Aus dem Fenster greifen, aufsetzen, einschalten: Das gelbe Rundumlicht macht auf dein Fahrzeug aufmerksam, noch bevor das Warndreieck steht.',
     ctaPrimary: 'BASE bei Amazon',
     ctaSecondary: 'Modelle vergleichen',
     trust: ['Neodym-Magnetfuß', '360° LED-Ring', 'IP54 wetterfest'],
@@ -38,23 +38,23 @@ export const landing = {
       'Ohne Werkzeug',
       'Ohne App',
       'Standard-Batterien',
-      'Nacht, Regen & Nebel',
+      'Mit Taschenlampe (BASE)',
     ],
   },
 
   problem: {
     label: 'Das Problem',
     textA: 'Ein Warndreieck aufzustellen heißt: aussteigen und 150 Meter und mehr an der Fahrbahn entlanglaufen – im Dunkeln, bei Regen, neben Verkehr mit Tempo 120.',
-    textB: 'QuickAlert dreht das um. Das Warnsignal sitzt dort, wo du bist –',
+    textB: 'QuickAlert hilft in den Minuten davor. Das Licht sitzt dort, wo du bist:',
     textAccent: 'auf dem Dach.',
     statsTitle: 'Die Realität in Zahlen (2024)',
-    link: 'Warum das Warndreieck allein nicht reicht',
+    link: 'Was in den ersten Minuten zählt',
   },
 
   steps: {
     label: 'So funktioniert es',
     titleA: 'Drei Handgriffe.',
-    titleB: 'Kein Fußweg in die Gefahrenzone.',
+    titleB: 'Danach folgt das Warndreieck.',
     items: [
       {
         title: 'Griffbereit',
@@ -66,25 +66,25 @@ export const landing = {
       },
       {
         title: 'Einschalten',
-        text: 'Ein Knopfdruck, und der Amber-LED-Ring warnt rundum – auch aus großer Entfernung sichtbar.',
+        text: 'Ein Knopfdruck, und der Amber-LED-Ring blinkt in alle Richtungen.',
       },
     ],
-    note: 'Das Warndreieck bleibt in Deutschland Pflicht. QuickAlert sorgt dafür, dass du gesehen wirst, bevor es steht.',
+    note: 'Das Warndreieck bleibt in Deutschland Pflicht und muss immer aufgestellt werden. QuickAlert ersetzt es nicht.',
   },
 
   features: {
     label: 'Technik',
-    titleA: 'Gebaut für den Moment,',
-    titleB: 'in dem alles schiefgeht.',
-    intro: 'Keine Spielerei, kein Aufbau. Ein robustes Gerät, das im Ernstfall einfach funktioniert.',
+    titleA: 'Wenige Teile,',
+    titleB: 'eine klare Aufgabe.',
+    intro: 'Kein Aufbau, kein Werkzeug, keine App. Aufsetzen und einschalten.',
     ring: {
       badge: 'Herzstück',
       title: '360° LED-Ring',
-      text: 'Amber-Warnlicht in alle Richtungen. So bist du von vorn, von hinten und von der Seite zu sehen.',
+      text: 'Gelbes Blinklicht in alle Richtungen: nach vorn, nach hinten und zu den Seiten.',
     },
     magnet: {
       title: 'Neodym-Magnetfuß',
-      text: 'Hält sicher auf dem Stahldach. Getestet bei einer Windlast von 180 Pa.',
+      text: 'Haftet am stehenden Fahrzeug auf Stahl. Windlast laut Hersteller bis 180 Pa. Vor dem Losfahren abnehmen.',
     },
     weather: {
       title: 'IP54 wetterfest',
@@ -92,7 +92,7 @@ export const landing = {
     },
     battery: {
       title: 'Standard-Batterien',
-      text: 'Handelsübliche Alkaline-Batterien, bereits inklusive. Keine Ladezeit, kein leerer Akku im Ernstfall.',
+      text: 'Handelsübliche Alkaline-Batterien, bereits inklusive. Keine Ladezeit. Bitte regelmäßig prüfen.',
     },
     compact: {
       title: 'Handschuhfach-Format',
@@ -107,31 +107,31 @@ export const landing = {
 
   specs: {
     label: 'Im Detail',
-    titleA: 'Technik, die im Ernstfall',
-    titleB: 'einfach funktioniert.',
-    text: 'Geprüft nach europäischen Standards, dokumentiert mit Zertifikaten. Alle Nachweise findest du unten auf dieser Seite.',
-    imageAlt: 'QuickAlert BASE – geprüfte Sicherheit',
+    titleA: 'Alle Daten',
+    titleB: 'auf einen Blick.',
+    text: 'Für das Modell CH-400-2 liegen Prüfberichte zur elektromagnetischen Verträglichkeit (EN IEC 55015, EN 61547) und zu Schadstoffen (RoHS) vor. Alle Unterlagen findest du unten auf dieser Seite.',
+    imageAlt: 'QuickAlert BASE mit leuchtendem 360°-LED-Ring',
     rows: [
       { label: 'Lichtquelle', value: '360° LED-Ring', sub: 'Amber' },
       { label: 'Befestigung', value: 'Neodym-Magnetfuß', sub: 'für Stahlflächen' },
       { label: 'Schutzart', value: 'IP54', sub: 'Spritzwasser & Staub' },
       { label: 'Stromversorgung', value: 'Standard-Batterien', sub: 'Alkaline, inklusive' },
       { label: 'Betriebstemperatur', value: '−10 °C bis +50 °C', sub: 'ganzjährig' },
-      { label: 'Windstabilität', value: '180 Pa', sub: 'getestet' },
+      { label: 'Windlast', value: 'bis 180 Pa', sub: 'laut Hersteller, im Stand' },
     ],
   },
 
   models: {
     label: 'Modelle',
     titleA: 'Zwei Modelle.',
-    titleB: 'Ein Ziel: gesehen werden.',
-    intro: 'BASE als zusätzliche Absicherung für Deutschland. PRO als vernetzte V16-Warnleuchte für Spanien.',
+    titleB: 'Zwei Aufgaben.',
+    intro: 'BASE ohne Vernetzung, PRO als vernetzte V16-Warnleuchte für Spanien. Keine von beiden ersetzt in Deutschland das Warndreieck.',
     priceNote: 'Einmalkauf · kein Abo · Preis ändert sich bei Amazon laufend',
     priceLabel: 'Aktueller Preis bei Amazon',
     base: {
-      country: 'Deutschland',
+      country: 'Ohne Vernetzung',
       name: 'QuickAlert BASE',
-      tagline: 'Die schnelle Absicherung – noch bevor das Warndreieck steht.',
+      tagline: 'Gelbes Rundumlicht und Taschenlampe für den Pannenfall.',
       imageAlt: 'QuickAlert BASE – LED-Warnleuchte fürs Auto mit Magnetfuß',
       features: [
         '360° Amber-LED-Ring',
@@ -146,10 +146,10 @@ export const landing = {
       badge: 'Vernetzt',
       country: 'Spanien',
       name: 'QuickAlert PRO',
-      tagline: 'V16 conectada – ersetzt in Spanien das Warndreieck.',
+      tagline: 'V16 conectada: ersetzt das Warndreieck bei in Spanien zugelassenen Fahrzeugen.',
       imageAlt: 'QuickAlert PRO – V16-Warnleuchte für Spanien mit Verpackung',
       features: [
-        'Alle Funktionen der BASE',
+        '360° Amber-LED-Ring und Magnetfuß',
         'Integriertes GPS-Modul',
         'Automatische Meldung an die DGT 3.0',
         '12 Jahre eSIM inklusive',
@@ -164,7 +164,7 @@ export const landing = {
     label: 'Vergleich',
     title: 'BASE oder PRO?',
     feature: 'Funktion',
-    market: 'Markt',
+    market: 'Ausführung',
     price: 'Preis',
     priceLink: 'Preis ansehen',
     rows: [
@@ -172,6 +172,7 @@ export const landing = {
       { feature: 'Neodym-Magnetfuß', base: true, pro: true },
       { feature: 'IP54 wetterfest', base: true, pro: true },
       { feature: 'Standard-Batterien inklusive', base: true, pro: true },
+      { feature: 'Weiße Taschenlampe', base: true, pro: false },
       { feature: 'V16-Zertifikat Spanien (IDIADA PC26020115)', base: false, pro: true },
       { feature: 'GPS-Standortmeldung an DGT 3.0', base: false, pro: true },
       { feature: '12 Jahre eSIM inklusive', base: false, pro: true },
@@ -180,17 +181,17 @@ export const landing = {
 
   legal: {
     label: 'Rechtslage',
-    titleA: 'Klar geregelt.',
-    titleB: 'In beiden Ländern.',
+    titleA: 'Zwei Länder.',
+    titleB: 'Zwei verschiedene Regeln.',
     germany: {
       name: 'Deutschland',
-      text: 'Das Warndreieck bleibt Pflicht (§ 53a StVZO). QuickAlert BASE ist die zusätzliche Absicherung, die sofort leuchtet – noch bevor du das Dreieck aufstellen kannst.',
+      text: 'Das Warndreieck bleibt Pflicht (§ 53a StVZO). Weder QuickAlert BASE noch QuickAlert PRO ersetzt es.',
     },
     spain: {
       name: 'Spanien',
-      text: 'Seit 01.01.2026 ist die vernetzte V16-Warnleuchte Pflicht. QuickAlert PRO ist nach IDIADA PC26020115 zertifiziert und meldet die Panne automatisch an die DGT 3.0.',
+      text: 'Seit 01.01.2026 ist die vernetzte V16-Warnleuchte für dort zugelassene Fahrzeuge Pflicht. QuickAlert PRO ist nach IDIADA PC26020115 zertifiziert und meldet die Panne automatisch an die DGT 3.0.',
     },
-    certLink: 'Alle Zertifikate & Nachweise ansehen',
+    certLink: 'Prüfberichte und Nachweise ansehen',
   },
 
   faq: {
@@ -201,7 +202,7 @@ export const landing = {
     items: [
       {
         q: 'Ersetzt QuickAlert das Warndreieck?',
-        a: 'In Deutschland nicht: Das Warndreieck bleibt Pflicht. QuickAlert BASE ist die zusätzliche Absicherung, die sofort leuchtet – noch bevor das Dreieck steht. In Spanien ersetzt die vernetzte V16-Leuchte seit 01.01.2026 das Warndreieck. Dafür ist QuickAlert PRO gemacht.',
+        a: 'In Deutschland nicht: Das Warndreieck bleibt Pflicht. Stell es immer auf, auch wenn die Leuchte schon blinkt. In Spanien ersetzt die vernetzte V16-Leuchte seit 01.01.2026 bei dort zugelassenen Fahrzeugen das Warndreieck. Dafür ist QuickAlert PRO gemacht.',
       },
       {
         q: 'Kann ich die BASE in Spanien als V16 nutzen?',
@@ -209,7 +210,7 @@ export const landing = {
       },
       {
         q: 'Welche Batterien brauche ich?',
-        a: 'Handelsübliche Alkaline-Batterien – sie sind im Lieferumfang enthalten. Den genauen Typ findest du in der Bedienungsanleitung. Ersatz bekommst du überall, kein Akku ist im Ernstfall leer.',
+        a: 'Handelsübliche Alkaline-Batterien – sie sind im Lieferumfang enthalten. Den genauen Typ findest du in der Bedienungsanleitung. Prüfe die Batterien alle sechs Monate und tausche sie rechtzeitig aus.',
       },
       {
         q: 'Hält der Magnet auf jedem Auto?',
@@ -221,7 +222,7 @@ export const landing = {
       },
       {
         q: 'Ist QuickAlert BASE eine V16-Warnleuchte?',
-        a: 'Nein. Die BASE ist eine magnetische LED-Warnleuchte für Deutschland ohne GPS und ohne DGT-Anbindung. V16-Warnleuchte im Sinne der spanischen Pflicht ist nur die QuickAlert PRO.',
+        a: 'Nein. Die BASE ist eine magnetische LED-Warnleuchte ohne GPS und ohne DGT-Anbindung. V16-Warnleuchte im Sinne der spanischen Pflicht ist nur die QuickAlert PRO.',
       },
       {
         q: 'Brauche ich im Spanien-Urlaub eine V16-Warnleuchte?',
@@ -237,9 +238,9 @@ export const landing = {
   gallery: {
     label: 'Produkt im Detail',
     titleA: 'Alles auf einen Blick.',
-    titleB: 'So wie auf Amazon.',
-    intro: 'Die Produktbilder aus unseren Amazon-Listings – mit kurzer Erklärung zu jedem Detail.',
-    tabBase: 'BASE · Deutschland',
+    titleB: 'Bild für Bild.',
+    intro: 'Die Produktbilder mit kurzer Erklärung zu jedem Detail.',
+    tabBase: 'BASE',
     tabPro: 'PRO · Spanien',
     prev: 'Vorheriges Bild',
     next: 'Nächstes Bild',
@@ -248,26 +249,22 @@ export const landing = {
     buyPro: 'PRO bei Amazon ansehen',
     base: [
       { title: 'QuickAlert BASE', text: 'Die Notfall-Warnleuchte mit Verpackung – kompakt, magnetisch und sofort einsatzbereit.' },
-      { title: 'Geprüfte Sicherheit', text: 'Prüfbericht PC21020060, CE-Kennzeichnung, IP54 und RoHS – unabhängig getestet und sauber dokumentiert.' },
-      { title: 'Kompakt. Griffbereit.', text: 'Klein genug für Tür- oder Handschuhfach. Mit starkem Magnetfuß für das Stahldach.' },
-      { title: 'In Sekunden einsatzbereit', text: 'Aus der Tür greifen, aufs Dach setzen, einschalten. Kein Aufstellen, kein Fußweg, keine Wartezeit.' },
-      { title: 'Warndreieck vs. QuickAlert', text: 'Statt Fußweg in der Gefahrenzone: in Sekunden auf dem Dach und rundum sichtbar. Das Warndreieck bleibt in Deutschland trotzdem Pflicht.' },
+      { title: '360° Amber-LED-Ring', text: 'Gelbes Blinklicht in alle Richtungen, dazu eine weiße Taschenlampe auf der zweiten Taste.' },
+      { title: 'In drei Schritten eingeschaltet', text: 'Aus der Tür greifen, aufs Dach setzen, einschalten. Danach das Warndreieck aufstellen.' },
     ],
     pro: [
       { title: 'QuickAlert PRO', text: 'Die vernetzte V16-Warnleuchte für Spanien – mit Verpackung.' },
-      { title: 'Ein Licht. Alle Richtungen.', text: '360°-LED-Lichtband, Ein-Knopf-Bedienung, starker Magnetfuß – GPS und eSIM sind integriert.' },
-      { title: 'Geprüfte Sicherheit', text: 'IDIADA PC26020115, zertifiziert nach DGT 3.0. Dazu IP54 und CE-Konformität.' },
       { title: 'Kompakt. Griffbereit.', text: 'Passt in jedes Handschuhfach – immer dabei, wenn es darauf ankommt.' },
-      { title: 'In Sekunden einsatzbereit', text: 'Aus der Tür greifen, aufs Dach setzen, einschalten. Kein Aufstellen, kein Fußweg.' },
+      { title: 'In drei Schritten eingeschaltet', text: 'Aus der Tür greifen, aufs Dach setzen, einschalten.' },
       { title: 'Meldet die Panne automatisch', text: 'GPS-Standortmeldung an die DGT 3.0 – ohne App, ohne Smartphone. 12 Jahre eSIM inklusive.' },
       { title: 'Ein Knopf. Sofort sichtbar.', text: 'Roter Ein-/Aus-Taster, eingravierte IDIADA-Prüfnummer und QuickAlert-Branding auf der Oberseite.' },
     ],
   },
 
   cta: {
-    titleA: 'Nicht warten.',
-    titleB: 'Sicher sein.',
-    text: 'Leg QuickAlert heute ins Handschuhfach – damit du im Ernstfall gesehen wirst.',
+    titleA: 'Griffbereit',
+    titleB: 'im Pannenfall.',
+    text: 'Leg QuickAlert ins Handschuhfach, direkt neben Warnweste und Bedienungsanleitung.',
     primary: 'Jetzt bei Amazon kaufen',
     secondary: 'Für Händler & Flotten',
   },
@@ -282,7 +279,7 @@ export const landing = {
 
   videos: {
     label: 'Video',
-    title: 'In Sekunden einsatzbereit.',
+    title: 'So funktioniert die Leuchte.',
     text: 'Sieh selbst, wie QuickAlert funktioniert: greifen, aufsetzen, einschalten.',
   },
 
@@ -301,7 +298,7 @@ export const landing = {
 
   footer: {
     tagline: 'Magnetische LED-Warnleuchte. Sichtbar, bevor es zu spät ist.',
-    certificates: 'Zertifikate',
+    certificates: 'Prüfberichte',
     guideV16: 'Ratgeber: V16-Warnleuchte',
     guides: 'Alle Ratgeber',
     guideCar: 'Warnleuchte fürs Auto',

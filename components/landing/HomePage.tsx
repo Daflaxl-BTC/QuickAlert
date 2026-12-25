@@ -98,7 +98,7 @@ export default function Home({ videos = [] }: { videos?: SiteVideo[] }) {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  const stats = [t.darkMode.stats.breakdowns, t.darkMode.stats.rearEnd, t.darkMode.stats.highway, t.darkMode.stats.fine]
+  const stats = Object.values(t.darkMode.stats)
 
   return (
     <main className="min-h-screen overflow-x-clip bg-[#0b0c0f] text-zinc-100 antialiased">
@@ -358,8 +358,8 @@ export default function Home({ videos = [] }: { videos?: SiteVideo[] }) {
               <div className="absolute inset-[8%] rounded-full bg-[#F5A623]/15 blur-[90px]" aria-hidden />
               <div className="relative overflow-hidden rounded-[32px] border border-white/10 shadow-[0_40px_90px_-30px_rgba(0,0,0,0.9)]">
                 <Image
-                  src="/landing/amazon/base-06.jpg"
-                  alt={l.gallery.base[3].title}
+                  src="/landing/amazon/base-schritte.jpg"
+                  alt={l.gallery.base[2].title}
                   width={1400}
                   height={1400}
                   sizes="(min-width: 1024px) 600px, 100vw"
@@ -453,7 +453,7 @@ export default function Home({ videos = [] }: { videos?: SiteVideo[] }) {
             <div className="absolute inset-[10%] rounded-full bg-[#F5A623]/15 blur-[90px]" aria-hidden />
             <div className="relative overflow-hidden rounded-[32px] border border-white/[0.08] bg-[#0f1015]">
               <Image
-                src="/landing/amazon/base-04.jpg"
+                src="/landing/amazon/base-licht.jpg"
                 alt={l.specs.imageAlt}
                 width={1400}
                 height={1400}
@@ -866,10 +866,13 @@ export default function Home({ videos = [] }: { videos?: SiteVideo[] }) {
 
 // Reihenfolge muss zu landing.gallery.base / .pro passen.
 // BASE 03 + 08 bewusst nicht dabei: enthalten "sichtbar bis 1 km" (kein Beleg, siehe .cursorrules).
+// BASE 04 und PRO 04 nicht dabei: "Geprüfte Sicherheit" ist die Bedeutung des GS-Zeichens, das wir nicht haben.
+// BASE 05 nicht dabei: 180 g / 91 mm im Bild widersprechen der Anleitung (120 g / 89 mm), erst nachmessen.
+// BASE 06/07 und PRO 03/06 nicht dabei: Aussagen "Kein Fußweg", "Warndreieck VS", "erhöhte Reichweite".
 // BASE 02/09 und PRO 02/09 nicht dabei: Hinweis "Neu · Launch September 2026" ist veraltet.
 const GALLERY_IMAGES = {
-  base: ['base-01', 'base-04', 'base-05', 'base-06', 'base-07'],
-  pro: ['pro-01', 'pro-03', 'pro-04', 'pro-05', 'pro-06', 'pro-07', 'pro-08'],
+  base: ['base-01', 'base-licht', 'base-schritte'],
+  pro: ['pro-01', 'pro-05', 'pro-schritte', 'pro-07', 'pro-08'],
 } as const
 
 type GalleryModel = keyof typeof GALLERY_IMAGES

@@ -10,12 +10,12 @@ import { YOUTUBE_VIDEOS, youtubeJsonLd } from '@/lib/youtube'
 import YouTubeEmbed from '@/components/YouTubeEmbed'
 
 const PATH = '/warnleuchte-auto'
-const UPDATED = '18.11.2026'
-const UPDATED_ISO = '2026-11-18'
+const UPDATED = '25.12.2026'
+const UPDATED_ISO = '2026-12-25'
 
 const TITLE = 'Warnleuchte fürs Auto: Kaufberatung & Einsatz'
 const DESCRIPTION =
-  'LED-Warnleuchte fürs Auto: worauf es beim Kauf ankommt, wie du sie bei einer Panne richtig einsetzt und warum sie das Warndreieck sinnvoll ergänzt. Mit QuickAlert BASE.'
+  'LED-Warnleuchte fürs Auto: worauf es beim Kauf ankommt, wie du sie bei einer Panne einsetzt und warum das Warndreieck Pflicht bleibt. Mit QuickAlert BASE.'
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -32,8 +32,8 @@ export const metadata: Metadata = {
 
 const FAQ = [
   {
-    q: 'Ist eine Warnleuchte fürs Auto in Deutschland erlaubt?',
-    a: 'Ja, als zusätzliche Absicherung. Vorgeschrieben bleiben Warndreieck und Warnweste (§ 53a StVZO). Die Warnleuchte ersetzt das Warndreieck nicht, sorgt aber dafür, dass du gesehen wirst, bevor es steht.',
+    q: 'Ersetzt eine Warnleuchte das Warndreieck?',
+    a: 'In Deutschland nicht. Vorgeschrieben bleiben Warndreieck und Warnweste (§ 53a StVZO). Stell das Warndreieck immer auf, auch wenn die Leuchte schon blinkt.',
   },
   {
     q: 'Hält die magnetische Warnleuchte auf jedem Autodach?',
@@ -41,11 +41,11 @@ const FAQ = [
   },
   {
     q: 'Batterie oder Akku: was ist besser?',
-    a: 'Für den Notfall Batterien. Ein Akku entlädt sich über Monate im Handschuhfach und ist im Ernstfall oft leer. QuickAlert BASE läuft mit handelsüblichen Alkaline-Batterien, die bereits beiliegen.',
+    a: 'Für den Notfall Batterien. Ein Akku entlädt sich über Monate im Handschuhfach und kann im Ernstfall leer sein. QuickAlert BASE läuft mit handelsüblichen Alkaline-Batterien, die bereits beiliegen.',
   },
   {
     q: 'Was ist der Unterschied zwischen Warnleuchte und V16-Warnleuchte?',
-    a: 'V16 bezeichnet die in Spanien vorgeschriebene, zertifizierte Warnleuchte. Seit 2026 muss sie dort zusätzlich ihren Standort per GPS an die DGT 3.0 melden. Für Deutschland ist das nicht erforderlich. Dort genügt eine LED-Warnleuchte als Ergänzung zum Warndreieck.',
+    a: 'V16 bezeichnet die in Spanien vorgeschriebene, zertifizierte Warnleuchte. Seit 2026 muss sie dort zusätzlich ihren Standort per GPS an die DGT 3.0 melden. Die Pflicht gilt für in Spanien zugelassene Fahrzeuge. In Deutschland bleibt das Warndreieck vorgeschrieben.',
   },
   {
     q: 'Wie lange hält eine LED-Warnleuchte im Einsatz?',
@@ -70,7 +70,7 @@ export default function Page() {
             headline: TITLE,
             description: DESCRIPTION,
             inLanguage: 'de-DE',
-            datePublished: UPDATED_ISO,
+            datePublished: '2026-11-18',
             dateModified: UPDATED_ISO,
             mainEntityOfPage: `${SITE_URL}${PATH}`,
             image: `${SITE_URL}/landing/amazon/base-01.jpg`,
@@ -88,34 +88,32 @@ export default function Page() {
         breadcrumb="Warnleuchte fürs Auto"
         parent={{ name: 'Ratgeber', href: '/ratgeber' }}
         eyebrow="Kaufberatung"
-        title="Warnleuchte fürs Auto: sofort sichtbar, ohne Fußweg in die Gefahrenzone"
-        lead="Eine magnetische LED-Warnleuchte sitzt in Sekunden auf dem Dach und warnt den nachfolgenden Verkehr, noch bevor das Warndreieck steht. Worauf es beim Kauf ankommt und wie du sie richtig einsetzt."
+        title="Warnleuchte fürs Auto: Kaufberatung und richtiger Einsatz"
+        lead="Eine magnetische LED-Warnleuchte sitzt nach wenigen Handgriffen auf dem Dach und macht mit gelbem Blinklicht auf dein Fahrzeug aufmerksam. Das Warndreieck stellst du danach trotzdem auf. Worauf es beim Kauf ankommt und wie du sie richtig einsetzt."
         updated={UPDATED}
       >
         <AnswerBox>
           Eine <strong>Warnleuchte fürs Auto</strong> ist eine kompakte LED-Leuchte mit Magnetfuß, die bei einer Panne
-          oder einem Unfall aufs Fahrzeugdach gesetzt wird und mit gelbem Blinklicht rundum warnt. In Deutschland
-          ergänzt sie das vorgeschriebene Warndreieck: Sie leuchtet sofort, während das Dreieck erst aufgestellt
-          werden muss.
+          oder einem Unfall aufs Fahrzeugdach gesetzt wird und in alle Richtungen gelb blinkt. Das Warndreieck ersetzt
+          sie in Deutschland nicht: Es bleibt Pflicht und muss immer aufgestellt werden.
         </AnswerBox>
 
-        <Section id="warndreieck" title="Warum das Warndreieck allein nicht reicht">
+        <Section id="warndreieck" title="Was in den ersten Minuten zählt">
           <p>
             Ein Warndreieck soll innerorts etwa 50 Meter, auf Landstraßen etwa 100 Meter und auf der Autobahn
             mindestens 150 Meter vor der Gefahrenstelle stehen. Um es aufzustellen, musst du genau diese Strecke an
             der Fahrbahn entlanglaufen, häufig bei Dunkelheit, Regen und Verkehr mit hoher Geschwindigkeit.
           </p>
           <p>
-            Eine magnetische Warnleuchte dreht die Reihenfolge um: <strong>Erst sichtbar werden, dann handeln.</strong>{' '}
-            Sie sitzt nach wenigen Sekunden auf dem Dach und warnt, während du die Warnweste anziehst, die Insassen
+            Eine magnetische Warnleuchte hilft in dieser Zeit. Sie blinkt bereits auf dem Dach, während du die Warnweste anziehst, die Insassen
             hinter die Leitplanke bringst und anschließend das Warndreieck aufstellst.
           </p>
         </Section>
 
         <div className="overflow-hidden rounded-3xl border border-white/10">
           <Image
-            src="/landing/amazon/base-06.jpg"
-            alt="QuickAlert BASE LED-Warnleuchte wird in Sekunden magnetisch aufs Autodach gesetzt"
+            src="/landing/amazon/base-schritte.jpg"
+            alt="QuickAlert BASE LED-Warnleuchte in drei Schritten aufs Autodach setzen und einschalten"
             width={1400}
             height={1400}
             sizes="(min-width: 768px) 720px, 100vw"
@@ -131,9 +129,9 @@ export default function Page() {
           <BulletList
             items={[
               <><strong>Rundum sichtbares Licht:</strong> Ein gelbes Warnlicht mit 360° Abstrahlung ist aus jeder Richtung zu sehen, auch wenn das Auto schräg steht.</>,
-              <><strong>Starker Magnetfuß:</strong> Neodym-Magnete haften sofort und halten auch bei starkem Fahrtwind. Achte auf eine geprüfte Windlast, bei QuickAlert BASE 180 Pa.</>,
+              <><strong>Starker Magnetfuß:</strong> Neodym-Magnete haften auf Stahl. Die Leuchte ist nur für das stehende Fahrzeug gedacht: vor dem Losfahren abnehmen. Windlast bei QuickAlert BASE laut Hersteller bis 180 Pa.</>,
               <><strong>Schutzart:</strong> Mindestens IP54, also Schutz gegen Spritzwasser und Staub.</>,
-              <><strong>Batterie statt Akku:</strong> Batterien halten im Handschuhfach über lange Zeit ihre Ladung. Ein Akku ist im Ernstfall oft leer.</>,
+              <><strong>Batterie statt Akku:</strong> Batterien halten im Handschuhfach über lange Zeit ihre Ladung. Ein Akku kann im Ernstfall leer sein.</>,
               <><strong>Temperaturbereich:</strong> Die Leuchte muss im Winter wie im Sommer funktionieren, zum Beispiel von −10 °C bis +50 °C.</>,
               <><strong>Format:</strong> Klein genug für Handschuh- oder Türfach, damit sie immer griffbereit ist.</>,
               <><strong>Für Spanien:</strong> Wer ein Fahrzeug mit spanischer Zulassung fährt, braucht eine vernetzte V16-Warnleuchte mit GPS.</>,
@@ -141,7 +139,7 @@ export default function Page() {
           />
           <ProductCta
             product="base"
-            market="Für Deutschland"
+            market="Ohne GPS · keine V16-Leuchte"
             name="QuickAlert BASE"
             text="360° Amber-LED-Ring, Neodym-Magnetfuß, IP54, Standard-Batterien inklusive."
             cta="BASE bei Amazon kaufen"

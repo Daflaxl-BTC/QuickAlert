@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: '%s | QuickAlert',
   },
   description:
-    'Magnetische LED-Warnleuchte fürs Auto: aufs Dach setzen, einschalten, gesehen werden. QuickAlert BASE für Deutschland, QuickAlert PRO als vernetzte V16-Warnleuchte für Spanien.',
+    'Magnetische LED-Warnleuchte fürs Auto: aufs Dach setzen und einschalten. QuickAlert BASE mit gelbem Rundumlicht und Taschenlampe, QuickAlert PRO als vernetzte V16-Warnleuchte für Spanien.',
   keywords: [
     'Warnleuchte Auto',
     'LED Warnleuchte',
@@ -58,14 +58,14 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: 'QuickAlert – Magnetische LED-Warnleuchte fürs Auto',
     description:
-      'Aufs Dach setzen, einschalten, gesehen werden. BASE für Deutschland, PRO als vernetzte V16-Warnleuchte für Spanien.',
+      'Aufs Dach setzen und einschalten. BASE mit gelbem Rundumlicht und Taschenlampe, PRO als vernetzte V16-Warnleuchte für Spanien.',
     images: [OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'QuickAlert – Magnetische LED-Warnleuchte fürs Auto',
     description:
-      'Aufs Dach setzen, einschalten, gesehen werden. BASE für Deutschland, PRO als vernetzte V16-Warnleuchte für Spanien.',
+      'Aufs Dach setzen und einschalten. BASE mit gelbem Rundumlicht und Taschenlampe, PRO als vernetzte V16-Warnleuchte für Spanien.',
     images: [OG_IMAGE.url],
   },
   robots: {

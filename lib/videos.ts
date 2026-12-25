@@ -7,6 +7,9 @@
  *
  * Quelle der Inhalte: Amazon-Produktvideos vom 15.11.2026 und Instagram-Reel
  * (Notion: „Amazon Ads & Coupon Q4 2026“ › Produktvideos).
+ *
+ * Stand 25.12.2026: BASE- und PRO-Video entfernt. Sie zeigen "Geprüfte Sicherheit", CE als Werbung,
+ * "sichtbar bis zu 1 km" und den Vergleich mit dem Warndreieck. Erst nach Neuschnitt wieder ablegen.
  */
 
 import { SITE_URL } from '@/lib/seo'
@@ -55,7 +58,7 @@ export const VIDEO_CATALOG: SiteVideo[] = [
     poster: '/videos/quickalert-reel.jpg',
     title: 'QuickAlert in 38 Sekunden: BASE und PRO im Einsatz',
     description:
-      'Kurzvideo: Warnleuchte aufs Autodach setzen und sofort gesehen werden. BASE für Deutschland, PRO als V16-Warnleuchte für Spanien.',
+      'Kurzvideo: Warnleuchte aufs Autodach setzen und einschalten. BASE ohne Vernetzung, PRO als V16-Warnleuchte für Spanien.',
     duration: 'PT38S',
     uploadDate: '2026-11-15',
     orientation: 'portrait',

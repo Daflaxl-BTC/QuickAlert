@@ -29,8 +29,8 @@ export const PRODUCTS = {
   base: {
     name: 'QuickAlert BASE – magnetische LED-Warnleuchte fürs Auto',
     description:
-      'Magnetische LED-Warnleuchte fürs Autodach mit 360° Amber-LED-Ring. Neodym-Magnetfuß, IP54, Standard-Batterien inklusive. Zusätzliche Absicherung zum Warndreieck in Deutschland.',
-    image: [`${SITE_URL}/landing/amazon/base-01.jpg`, `${SITE_URL}/landing/amazon/base-04.jpg`],
+      'Magnetische LED-Warnleuchte fürs Autodach mit 360° Amber-LED-Ring. Neodym-Magnetfuß, IP54, Standard-Batterien inklusive. Ersetzt das Warndreieck nicht.',
+    image: [`${SITE_URL}/landing/amazon/base-01.jpg`, `${SITE_URL}/landing/amazon/base-licht.jpg`],
     gtin13: '4270005258300',
     asin: 'B0HFGL3YC5',
     url: () => amazonProductUrl('base'),

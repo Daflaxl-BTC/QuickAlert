@@ -6,7 +6,7 @@ import { AnswerBox, BulletList, FaqList, GuideShell, ProductCta, Section } from 
 import { articleJsonLd, breadcrumbJsonLd, faqJsonLd } from '@/lib/seo'
 
 const PATH = '/warndreieck-abstand'
-const UPDATED = '18.11.2026'
+const UPDATED = '25.12.2026'
 
 const TITLE = 'Warndreieck Abstand: Autobahn & Landstraße'
 const DESCRIPTION =
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     url: PATH,
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: '/landing/amazon/base-07.jpg', width: 1400, height: 1400, alt: 'Warndreieck im Vergleich zur magnetischen LED-Warnleuchte' }],
+    images: [{ url: '/landing/amazon/base-licht.jpg', width: 1400, height: 1400, alt: 'Magnetische LED-Warnleuchte QuickAlert BASE mit leuchtendem LED-Ring' }],
   },
 }
 
@@ -40,7 +40,7 @@ const FAQ = [
   },
   {
     q: 'Ersetzt eine Warnleuchte das Warndreieck?',
-    a: 'In Deutschland nicht. Eine magnetische Warnleuchte auf dem Dach ist eine zusätzliche Absicherung, die sofort leuchtet, während das Warndreieck erst aufgestellt werden muss.',
+    a: 'In Deutschland nicht. Das Warndreieck muss immer aufgestellt werden, auch wenn auf dem Dach schon eine Warnleuchte blinkt.',
   },
 ] as const
 
@@ -54,7 +54,7 @@ export default function Page() {
             { name: 'Ratgeber', path: '/ratgeber' },
             { name: 'Warndreieck Abstand', path: PATH },
           ]),
-          articleJsonLd({ path: PATH, title: TITLE, description: DESCRIPTION, image: '/landing/amazon/base-07.jpg' }),
+          articleJsonLd({ path: PATH, title: TITLE, description: DESCRIPTION, image: '/landing/amazon/base-licht.jpg', modified: '2026-12-25' }),
           faqJsonLd(FAQ),
         ]}
       />
@@ -139,8 +139,8 @@ export default function Page() {
 
         <div className="overflow-hidden rounded-3xl border border-white/10">
           <Image
-            src="/landing/amazon/base-07.jpg"
-            alt="Vergleich Warndreieck und magnetische LED-Warnleuchte QuickAlert BASE auf dem Autodach"
+            src="/landing/amazon/base-licht.jpg"
+            alt="Magnetische LED-Warnleuchte QuickAlert BASE mit leuchtendem 360°-LED-Ring"
             width={1400}
             height={1400}
             sizes="(min-width: 768px) 720px, 100vw"
@@ -150,18 +150,18 @@ export default function Page() {
 
         <Section title="Das Problem: die ersten Minuten">
           <p>
-            Bis das Warndreieck 150 Meter hinter dem Fahrzeug steht, vergehen schnell zwei bis drei Minuten. Genau in
+            Bis das Warndreieck 150 Meter hinter dem Fahrzeug steht, vergehen einige Minuten. Genau in
             dieser Zeit ist die Pannenstelle am schlechtesten gesichert, und du bist zu Fuß an der Fahrbahn unterwegs.
           </p>
           <p>
-            Eine <strong>magnetische LED-Warnleuchte</strong> schließt diese Lücke: Sie sitzt nach wenigen Sekunden
-            auf dem Dach und warnt rundum, noch bevor du aussteigst. Das Warndreieck stellst du danach trotzdem auf.
+            Eine <strong>magnetische LED-Warnleuchte</strong> hilft in dieser Zeit: Sie sitzt auf dem Dach und
+            blinkt in alle Richtungen. Das Warndreieck stellst du danach trotzdem auf.
           </p>
           <ProductCta
             product="base"
-            market="Für Deutschland · Zusätzliche Absicherung"
+            market="Ohne GPS · keine V16-Leuchte"
             name="QuickAlert BASE"
-            text="Magnetische LED-Warnleuchte fürs Auto mit 360°-LED-Ring. Sofort sichtbar, noch bevor das Warndreieck steht."
+            text="Magnetische LED-Warnleuchte fürs Auto mit 360°-LED-Ring. Blinkt auf Knopfdruck, ersetzt das Warndreieck aber nicht."
             cta="BASE bei Amazon ansehen"
           />
           <p>
